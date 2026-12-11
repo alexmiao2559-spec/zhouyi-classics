@@ -1,0 +1,6977 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "title": "太玄經",
+    "pageId": 25543,
+    "revisionId": 2651096,
+    "timestamp": "2026-02-23T02:04:43Z"
+  },
+  "heads": [
+    {
+      "number": 1,
+      "name": "中",
+      "tetragram": "𝌆",
+      "statement": "中。陽氣潛萌于黃宮。信無不在乎中。",
+      "digits": {
+        "fang": 1,
+        "zhou": 1,
+        "bu": 1,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "昆侖磅礴。幽。",
+          "measure": "昆侖磅礴。思之貞也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》中首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "神戰于玄。其陳陰陽。",
+          "measure": "神戰于玄。善惡並也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》中首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "龍出於中。首尾信。可以爲中庸。",
+          "measure": "龍出於中。見其造也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》中首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "庳虛無因。大受性命。否。",
+          "measure": "庳虛之否。不能大受也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》中首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "日正于天。利用其辰作主。",
+          "measure": "日正於天。貴當位也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》中首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "月闕其摶。不如開明於西。",
+          "measure": "月闕其摶。賤始退也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》中首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "酋酋。火魁頤。水包貞。",
+          "measure": "酋酋之包。任臣則也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》中首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "黃不黃。覆秋常。",
+          "measure": "黃不黃。失中德也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》中首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "顛靈氣形反。",
+          "measure": "顛靈之反。時不克也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》中首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "周",
+      "tetragram": "𝌇",
+      "statement": "周。陽氣周神而反乎始。物繼其彙。",
+      "digits": {
+        "fang": 1,
+        "zhou": 1,
+        "bu": 1,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "還于天心。何德之僭。否。",
+          "measure": "也還心之否。中不恕也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》周首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "植中樞。周無隅。",
+          "measure": "植中樞。立督慮也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》周首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "出我入我。吉凶之魁。",
+          "measure": "出我入我不可不懼也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》周首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "帶其鈎鞶。錘以玉環。",
+          "measure": "帶其鈎鞶。自約束也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》周首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "土中其廬。設其金輿。厥戒渝。",
+          "measure": "廬金戒渝。小人不克也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》周首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "信周其誠。上亨於天。",
+          "measure": "信周其誠。上通也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》周首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "豐淫見其朋還于蒙。不克從。",
+          "measure": "豐淫見朋。不能從也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》周首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "還過躬外。其禍不大。",
+          "measure": "還過躬外。禍不中也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》周首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "還於喪。或棄之行。",
+          "measure": "還於喪。其道窮也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》周首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "礥",
+      "tetragram": "𝌈",
+      "statement": "礥。陽氣微動。動而礥礥。物生而難。",
+      "digits": {
+        "fang": 1,
+        "zhou": 1,
+        "bu": 1,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "黃純於潛。不見其畛。藏郁於泉。",
+          "measure": "黃純於潛。化在嘖也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》礥首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "黃不純。屈於根。",
+          "measure": "黃不純。失中適也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》礥首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "赤子扶扶。元貞有終。",
+          "measure": "赤子扶扶。父母詹也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》礥首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "拔我不德。以力不克。",
+          "measure": "拔我不德。力不堪也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》礥首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "拔車山淵。宜於大人。",
+          "measure": "拔車山淵。大位力也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》礥首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "將其車。入於丘虛。",
+          "measure": "將車入虛。道不得也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》礥首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "出險登丘。或牽之牛。",
+          "measure": "出險登丘。莫之代也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》礥首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "車不拔。骭軸折。",
+          "measure": "車不拔。躬自賊也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》礥首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "崇崇高山。下有川波其人有輯航。可與過其。",
+          "measure": "高山大川。不輯航不克也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》礥首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "閑",
+      "tetragram": "𝌉",
+      "statement": "閑。陽氣閑于陰。礥然物咸見閑。",
+      "digits": {
+        "fang": 1,
+        "zhou": 1,
+        "bu": 2,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "蛇伏於泥。無雄有雌。終莫受施。",
+          "measure": "蛇伏於泥。君不君也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》閑首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "閑其藏。固珍寶。",
+          "measure": "閑其藏。中心淵也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》閑首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "關無鍵。舍金管。",
+          "measure": "關無鍵。盜入門也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》閑首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "拔我輗軏。小得利小征。",
+          "measure": "拔我輗軏。貴以信也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》閑首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "礥而閑而。拔我奸而。非石如石。厲。",
+          "measure": "礥閑如石。其敵堅也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》閑首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "閑黃垁。席金笫。",
+          "measure": "閑黃垁。以固德也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》閑首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "跙跙。閑於遽篨。或寢之廬。",
+          "measure": "跙跙之閑惡在舍也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》閑首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "赤臭播關。大君不閑。克國乘家。",
+          "measure": "赤臭播關。恐入室也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》閑首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "閑門以終。虛。",
+          "measure": "閑門以虛。終不可實也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》閑首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "少",
+      "tetragram": "𝌊",
+      "statement": "少。陽氣澹然施於淵物謙然能自韯。",
+      "digits": {
+        "fang": 1,
+        "zhou": 1,
+        "bu": 2,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "冥自少。眇于謙。",
+          "measure": "冥自少。不見謙也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》少首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "自少不至。懷其恤。",
+          "measure": "自少不至。謙不誠也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》少首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "動韯其得。人主之式。",
+          "measure": "韯其得。其謙貞也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》少首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "貧貧。或妄之振。",
+          "measure": "貧貧妄振。不能守正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》少首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "地自沖。下於川。",
+          "measure": "地自沖。人之所聖也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》少首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "少持滿。今盛後傾。",
+          "measure": "少持滿何足盛也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》少首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "貧自究。利用見富。",
+          "measure": "貧自究。富之聘也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》少首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "貧不貧。人莫之振。",
+          "measure": "貧不貧。何足敬也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》少首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "密雨溟沐。潤於枯瀆。三日射穀。",
+          "measure": "密雨射穀。謙之敬也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》少首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "戾",
+      "tetragram": "𝌋",
+      "statement": "戾。陽氣孚微。物各乖離。而觸其類。",
+      "digits": {
+        "fang": 1,
+        "zhou": 1,
+        "bu": 2,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "虛既邪。心有傾。",
+          "measure": "虛邪心傾懷不正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》戾首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "正其腹。引其背。酋貞。",
+          "measure": "正其腹。中心定也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》戾首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "戾其腹。正其背。",
+          "measure": "戾腹正背。中外爭也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》戾首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "夫妻反道。維家之保。",
+          "measure": "夫妻反道各有守也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》戾首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "東南射兕。西北其矢。",
+          "measure": "東南射兕。不得其首也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》戾首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "準繩規矩。不同其施。",
+          "measure": "準繩規矩。乖其道也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》戾首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "女不女。其心予。覆夫諝。",
+          "measure": "女不女。大可醜也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》戾首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "殺生相午。中和其道。",
+          "measure": "殺生相午。中爲界也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》戾首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "倉靈之雌。不同宿而離失則歲之功乖。",
+          "measure": "倉靈之雌。失作敗也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》戾首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "上",
+      "tetragram": "𝌌",
+      "statement": "上。陽氣育物於下。咸射地而登乎上。",
+      "digits": {
+        "fang": 1,
+        "zhou": 1,
+        "bu": 3,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "上其純心。挫厥鏩鏩。",
+          "measure": "上純其心。和以悅也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》上首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "上無根。思登于天。穀在於淵。",
+          "measure": "上無根。不能自活也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》上首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "出於幽谷。登於茂木。思其珍榖。",
+          "measure": "出穀登木。知方向也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》上首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "卽上不貞。無根繁榮。孚虛名。",
+          "measure": "卽上不貞。妄升也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》上首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "鳴鶴升自深澤。階天不作。",
+          "measure": "鳴鶴不作有諸中也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》上首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "升於堂。顛衣到裳。廷人不慶。",
+          "measure": "升堂顛到。失大衆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》上首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "升於顛台。或拄之材。",
+          "measure": "升台得拄。輔拂堅也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》上首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "升于高危。或斧之梯。",
+          "measure": "升危斧梯。失士民也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》上首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "棲于菑初亡後得基。",
+          "measure": "棲菑得基後得人也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》上首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "干",
+      "tetragram": "𝌍",
+      "statement": "干。如人鑽乎堅。鉿然有穿。",
+      "digits": {
+        "fang": 1,
+        "zhou": 1,
+        "bu": 3,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "丸鑽鑽于內隟厲。",
+          "measure": "丸鑽於內。轉丸非也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》干首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "以微干正。維用軌命。",
+          "measure": "以微干正。維大諫微也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》干首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "箝鍵挈挈。匪貞。",
+          "measure": "箝鍵挈挈。干祿回也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》干首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "干言入骨。時貞。",
+          "measure": "干骨之時。直其道也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》干首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "蚩蚩。干於丘飴。或錫之壞。",
+          "measure": "蚩蚩之干。錫不好也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》干首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "干干於天貞馴。",
+          "measure": "干干之貞。順可保也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》干首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "河戟解解。遘。",
+          "measure": "河戟解解。不容道也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》干首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "赤舌燒城。吐水於缾。",
+          "measure": "赤舌燒城。君子以解祟也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》干首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "干于浮雲。從墜於天。",
+          "measure": "干於浮雲。乃從天墜也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》干首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "𤕠",
+      "tetragram": "𝌎",
+      "statement": "𤕠。陽氣強內而弱外。物咸扶而進乎大。",
+      "digits": {
+        "fang": 1,
+        "zhou": 1,
+        "bu": 3,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "自我匍匐。好是冥德。",
+          "measure": "匍匐冥德。若無行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》𤕠首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "熒𤕠狧狧。不利有攸往。",
+          "measure": "熒𤕠狧狧。多欲往也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》𤕠首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "卉炎於𤕠。宜於丘陵。",
+          "measure": "卉炎丘陵。短臨長也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》𤕠首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "𤕠於酒食。肥無譽。",
+          "measure": "𤕠於酒食。仕無方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》𤕠首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "𤕠有足。讬堅榖。",
+          "measure": "𤕠有足。位正當也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》𤕠首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "獨𤕠逝逝。利小不利大。",
+          "measure": "獨𤕠逝逝。不可大也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》𤕠首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "白日臨辰。可以卒其所聞。",
+          "measure": "白日臨辰。老得勢也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》𤕠首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "蚤虱之𤕠。厲。",
+          "measure": "蚤虱之𤕠。不足賴也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》𤕠首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "全𤕠。絭其首尾。臨於淵。",
+          "measure": "全𤕠之絭恐遇害也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》𤕠首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "羨",
+      "tetragram": "𝌏",
+      "statement": "羨。陽氣贊幽。推包羨爽。未得正行。",
+      "digits": {
+        "fang": 1,
+        "zhou": 2,
+        "bu": 1,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "羨于初其次迂塗。",
+          "measure": "羨于初後難正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》羨首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "羨於微。克復可以爲儀。",
+          "measure": "羨微克復。不遠定也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》羨首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "羨于塗。不能直如。",
+          "measure": "羨于塗。不能直行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》羨首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "羨權正。吉人不幸。",
+          "measure": "羨權正。善反常也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》羨首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "孔道夷如。蹊路微如。大輿之憂。",
+          "measure": "孔道之夷。奚不遵也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》羨首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大虛既邪。或直之。或翼之。得矢夫。",
+          "measure": "虛邪實夫。得賢臣也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》羨首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "曲其故。迂其塗厲之訓。",
+          "measure": "曲其故。爲作意也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》羨首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "羨其足濟於溝瀆。面貞。",
+          "measure": "羨其足。避凶事也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》羨首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "車軸折。其衡抈。四馬就括。高人吐血。",
+          "measure": "軸折吐血。不可悔也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》羨首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "name": "差",
+      "tetragram": "𝌐",
+      "statement": "差。陽氣蠢辟於東。帝由羣雍。物差其容。",
+      "digits": {
+        "fang": 1,
+        "zhou": 2,
+        "bu": 1,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "微失自攻。端。",
+          "measure": "微失自攻。人未知也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》差首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "其所好。將以致其所惡。",
+          "measure": "其所好。漸以差也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》差首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "其亡其亡將至於暉光。",
+          "measure": "其亡其亡震自衛也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》差首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "過小善善。不克。",
+          "measure": "過小善。不能至大也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》差首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "過門折入。得彼中行。",
+          "measure": "過門折入。近複還也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》差首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大跌。過其門。不入其室。",
+          "measure": "大跌不入誠可患也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》差首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "累卵業嶪。懼貞安。",
+          "measure": "累卵業業。自危作安也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》差首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "足累累。其步躟躍。輔銘滅麋。",
+          "measure": "足累累。履過不還也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》差首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "過其枯城或蘖青青。",
+          "measure": "過其枯城。改過更生也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》差首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "name": "童",
+      "tetragram": "𝌑",
+      "statement": "童。陽氣始窺。物僮然咸未有知。",
+      "digits": {
+        "fang": 1,
+        "zhou": 2,
+        "bu": 1,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "顓童不寤。會我蒙昏。",
+          "measure": "顓童不寤。恐終晦也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》童首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "錯于靈蓍。焯於龜資出泥入脂。",
+          "measure": "錯蓍焯龜。比光道也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》童首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "東辰以明。不能以行。",
+          "measure": "東辰以明。奚不逝也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》童首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "或後前夫。先錫之光。",
+          "measure": "或後前夫。先光大也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》童首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "蒙柴求兕。其得不美。",
+          "measure": "蒙柴求兕。得不慶也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》童首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大開惟幕。以引方客。",
+          "measure": "大開惟幕。覽衆明也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》童首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "修侏侏。比于朱儒。",
+          "measure": "洙侏之修無可爲也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》童首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "或擊之。或刺之。修其玄鍳。渝。",
+          "measure": "擊之刺之。過以衰也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》童首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "童麋觸犀。灰其首。",
+          "measure": "童麋觸犀。還自累也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》童首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "name": "增",
+      "tetragram": "𝌒",
+      "statement": "增。陽氣蕃息。物則增益。日宣而殖。",
+      "digits": {
+        "fang": 1,
+        "zhou": 2,
+        "bu": 2,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "聞貞增默。外人不得。",
+          "measure": "聞貞增默。識內也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》增首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "不增其方。而增其光。冥。",
+          "measure": "不增其方。徒飾外也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》增首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "木以止漸增。",
+          "measure": "木止漸增。不可蓋也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》增首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "要不克。或增之戴。",
+          "measure": "要不克。可敗也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》增首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "澤庳其容。衆潤攸同。",
+          "measure": "澤庳其容。謙虛大也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》增首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "朱車燭分。一日增我三千。君子慶。小人傷。",
+          "measure": "朱車之增小人不當也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》增首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "增其高。刃其峭。丘貞。",
+          "measure": "増高刃峭。於損皆行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》增首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "兼貝以役。往益來。",
+          "measure": "兼貝以役前慶後亡也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》增首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "崔嵬不崩。賴彼岟崥。",
+          "measure": "羣士橿橿也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》增首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "name": "銳",
+      "tetragram": "𝌓",
+      "statement": "銳。陽氣岑以銳。物之生也咸專一而不二。",
+      "digits": {
+        "fang": 1,
+        "zhou": 2,
+        "bu": 2,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "蟹之郭索。後引黃泉。",
+          "measure": "蟹之郭索。心不一也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》銳首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "銳一無不達。",
+          "measure": "執道必也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》銳首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "狂銳蕩。",
+          "measure": "狂銳之蕩。不能處一也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》銳首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "銳于時。無不利。",
+          "measure": "銳于時。得其適也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》銳首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "銳其東。忘其西。見其背。不見其心。",
+          "measure": "銳東忘西不能回避也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》銳首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "銳醜。含于五軌萬鍾。貞。",
+          "measure": "銳於醜。福祿無量也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》銳首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "銳於利忝惡至。",
+          "measure": "銳於利。辱在一方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》銳首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "銳其銳。救其敗。",
+          "measure": "銳其銳。恐轉作殃也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》銳首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "陵崢岸峭。陁。",
+          "measure": "陵崢岸峭。銳極必崩也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》銳首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "name": "達",
+      "tetragram": "𝌔",
+      "statement": "達。陽氣枝枝條出。物莫不達。",
+      "digits": {
+        "fang": 1,
+        "zhou": 2,
+        "bu": 2,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "中冥獨達。迥迥不屈。",
+          "measure": "中冥獨達內曉無方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》達首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "迷腹達目。",
+          "measure": "迷腹達目以道不明也。",
+          "measureMarkerPresent": false,
+          "source": "《太玄经》達首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "蒼木維流。厥美可以達於瓜苞。",
+          "measure": "蒼木維流。內恕以量也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》達首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "小利小達。大迷。扁扁不救。",
+          "measure": "小達大迷。獨曉隅方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》達首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "達於中衢。小大無迷。",
+          "measure": "達於中衢。道四通也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》達首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大達無畛。不要止洫作。否。",
+          "measure": "大達無畛。不可徧從也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》達首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "達於砭割。前亡後賴。",
+          "measure": "達於砭割。終以不廢也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》達首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "迷目達腹。",
+          "measure": "迷目達腹。外惑其內也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》達首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "達於咎。貞終譽。",
+          "measure": "達咎終譽。善以道退也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》達首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "name": "交",
+      "tetragram": "𝌕",
+      "statement": "交。陽交于陰。陰交于陽物登明堂。矞矞皇皇",
+      "digits": {
+        "fang": 1,
+        "zhou": 2,
+        "bu": 3,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "冥交于神齊。不以其貞。",
+          "measure": "冥交不貞。懷非含慚也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》交首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "冥交有孚。明如。",
+          "measure": "冥交之孚。信接神明也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》交首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "交于木石。",
+          "measure": "交于木石不能向人也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》交首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "往來熏熏。得亡之門。",
+          "measure": "往來熏熏。與神交行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》交首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "交於鶯猩。不獲其榮。",
+          "measure": "交於鶯猩。鳥獸同方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》交首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大圈閎閎。小圈交之我有靈肴。與爾肴之。",
+          "measure": "小大之交待煥光也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》交首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "交于鳥鼠。費其資黍。",
+          "measure": "交于鳥鼠。徒費也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》交首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "戈矛往來以其貞不悔。",
+          "measure": "戈矛往來征不可廢也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》交首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "交于戰伐。不貞覆於城猛則噉。",
+          "measure": "交于戰伐。奚可遂也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》交首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "name": "䎡",
+      "tetragram": "𝌖",
+      "statement": "䎡：陽氣能剛能柔，能作能休，見難而縮。",
+      "digits": {
+        "fang": 1,
+        "zhou": 2,
+        "bu": 3,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "赤卉方銳，利進以退。",
+          "measure": "赤卉方銳，退以動也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䎡首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "䎡其心，作疾。",
+          "measure": "䎡其心，中無勇也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䎡首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "䎡其䣛，守其節，雖勿肆，終無拂。",
+          "measure": "䎡其䣛，體不可肆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䎡首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "䎡其哇，三歲不噣。",
+          "measure": "䎡哇不噣，時數失也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䎡首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "黃菌不誕，俟于慶雲。",
+          "measure": "黃菌不誕，俟求耦也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䎡首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "縮失時，或承之菑。",
+          "measure": "縮失時，坐逋後也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䎡首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "詘其節，執其術，共所歾。",
+          "measure": "詘節共歾，內有主也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䎡首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "窾枯木，丁沖振其枝，小人有耎，三卻鈎羅。",
+          "measure": "窾木之振，小人見侮也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䎡首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "悔縮，往去來複。",
+          "measure": "悔縮之複，得在後也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䎡首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "name": "傒",
+      "tetragram": "𝌗",
+      "statement": "傒。陽氣有傒。可以進而進。物咸得其願。",
+      "digits": {
+        "fang": 1,
+        "zhou": 2,
+        "bu": 3,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "冥賊傒天。凶。",
+          "measure": "冥賊之傒。時無吉也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》傒首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "冥德傒天。昌。",
+          "measure": "冥德之傒。昌將日也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》傒首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "傒後時。",
+          "measure": "徯而後之。解也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》傒首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "詘其角。直其足維以傒穀。",
+          "measure": "屈角直足。不伎刺也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》傒首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "大爵集于宮庸。小人庳傒空。",
+          "measure": "宮庸之爵。不可空得也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》傒首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "傒福貞貞。食于金。",
+          "measure": "傒福貞貞。正可服也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》傒首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "傒禍介介。凶人之郵。",
+          "measure": "傒禍介介。輿禍期也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》傒首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "不禍禍。傒天活我。",
+          "measure": "禍不禍。非厥訧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》傒首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "傒尫尫。天撲之顙。",
+          "measure": "傒尫之撲。終不可治也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》傒首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "name": "從",
+      "tetragram": "𝌘",
+      "statement": "從。陽躍于淵、于澤、于田、于嶽。物企其足。",
+      "digits": {
+        "fang": 1,
+        "zhou": 3,
+        "bu": 1,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "日幽嬪之。月冥隨之。基。",
+          "measure": "日冥月隨。臣應基也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》從首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "方出旭旭。朋從爾醜。",
+          "measure": "方出朋從。不知所之也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》從首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "人不攻之。自然證。",
+          "measure": "人不攻之。自然證也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》從首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "鳴從不藏。有女承其血匡。亡。",
+          "measure": "鳴從之亡。奚足朋也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》從首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "從水之科。滿。",
+          "measure": "從水之科。不自越也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》從首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "從其目。失其腹。",
+          "measure": "從目失腹。欲丕從也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》從首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "拂其惡。從其淑。雄黃食肉。",
+          "measure": "拂惡從淑。救凶也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》從首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "從不淑。禍飛不逐。",
+          "measure": "從不淑。禍不可訟也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》從首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "從徽徽。乃升於階。終。",
+          "measure": "從徽徽。後得功也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》從首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "name": "進",
+      "tetragram": "𝌙",
+      "statement": "進。陽引而進。物出溱溱。開明而前。",
+      "digits": {
+        "fang": 1,
+        "zhou": 3,
+        "bu": 1,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "冥進否。作退母。",
+          "measure": "冥進否。邪作退也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》進首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "進以中刑。大人獨見。",
+          "measure": "進以中刑。刑不可外也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》進首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "狂章章。不得中行。",
+          "measure": "狂章章。進不中也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》進首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "日飛懸陰。萬物融融。",
+          "measure": "日飛懸陰。君道隆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》進首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "進以欋疏。或杖之扶。",
+          "measure": "進以欋疏。制于宗也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》進首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "進以高明。受址無疆。",
+          "measure": "進以高明。其道迂也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》進首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "進非其以。聽咎窒耳。",
+          "measure": "進非其以。毀滋章也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》進首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "進于淵。君子用船。",
+          "measure": "進淵用船。以道行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》進首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "逆馮山川。三歲不還。",
+          "measure": "逆馮山川。終不可長也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》進首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "name": "釋",
+      "tetragram": "𝌚",
+      "statement": "釋。陽氣和震。圜煦釋物。咸稅其枯。而解其甲。",
+      "digits": {
+        "fang": 1,
+        "zhou": 3,
+        "bu": 1,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "動而無名酋。",
+          "measure": "動而無名不可得名也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》釋首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "動于向景。",
+          "measure": "動于向景。不足觀聽也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》釋首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "風動雷興。從其高崇。",
+          "measure": "風動雷興動有爲也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》釋首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "動之丘陵。失澤朋。",
+          "measure": "動之丘陵。失下危也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》釋首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "和釋之脂。四國之夷。",
+          "measure": "和釋之脂。民說無疆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》釋首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "震於庭。喪其和貞。",
+          "measure": "震於庭。和正俱亡也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》釋首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "震震不侮。濯漱其訽。",
+          "measure": "震震不侮。解恥無方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》釋首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "震於利顛仆死。",
+          "measure": "震於利。與死行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》釋首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "今獄後穀。終說桎梏。",
+          "measure": "今獄後谷。於彼釋殃也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》釋首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "name": "格",
+      "tetragram": "𝌛",
+      "statement": "格。陽乞內壯。能格乎羣陰。攘而卻之。",
+      "digits": {
+        "fang": 1,
+        "zhou": 3,
+        "bu": 2,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "格內善。失貞類。",
+          "measure": "格內善。中不宵也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》格首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "格內惡。幽貞。",
+          "measure": "格內惡。幽貞妙也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》格首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "裳格鞶鈎。渝。",
+          "measure": "裳格鞶鈎。無以制也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》格首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "畢格禽。鳥之貞。",
+          "measure": "畢格禽。正法位也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》格首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "膠漆釋。弓不射。角不離。",
+          "measure": "膠漆釋。信不結也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》格首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "息金消石。往小來奕。",
+          "measure": "息金消石。美日大也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》格首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "格其珍類。龜縞厲。",
+          "measure": "格其珍類。無以自匡也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》格首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "格彼鞶堅。君子得時小人鬄憂。",
+          "measure": "格彼鞶堅。誼不得行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》格首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "郭其目。鱎其角。不庳其體。濮。",
+          "measure": "郭目鱎角。還自傷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》格首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "name": "夷",
+      "tetragram": "𝌜",
+      "statement": "夷：陽氣傷𨲞。陰無救瘣。物則平易。",
+      "digits": {
+        "fang": 1,
+        "zhou": 3,
+        "bu": 2,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "載幽貳。執夷內。",
+          "measure": "載幽執夷。易其內也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》夷首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "陰夷。冒於天罔。",
+          "measure": "陰夷冒罔。疏不失也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》夷首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "柔。嬰兒于號。三日不嗄。",
+          "measure": "嬰兒于號。中心和也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》夷首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "夷其牙。或。飲之徒。",
+          "measure": "夷其牙。食不足嘉也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》夷首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "中夷。無不利。",
+          "measure": "中夷之利。其道多也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》夷首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "夷於廬。其宅丘虛。",
+          "measure": "夷幹廬。厥得亡也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》夷首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "幹柔幹弱。離木艾金。夷。",
+          "measure": "幹柔。柔勝強也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》夷首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "夷其角。厲。",
+          "measure": "夷其角。以威傷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》夷首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "夷其耇。利敬病年。貞。",
+          "measure": "夷耇之貞懸事向也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》夷首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "name": "樂",
+      "tetragram": "𝌝",
+      "statement": "樂。陽氣出奧。舒疊得以和淖。物咸喜樂。",
+      "digits": {
+        "fang": 1,
+        "zhou": 3,
+        "bu": 2,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "獨樂款款。及不遠。",
+          "measure": "獨樂款款。淫其內也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》樂首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "樂不可支。辰於天。",
+          "measure": "樂不可支。以時歲也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》樂首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "不宴不雅。嘄呱啞咋。號咷倚戶。",
+          "measure": "不宴不雅。禮樂廢也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》樂首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "拂其系。絕其纗。佚厥心。",
+          "measure": "拂系絶纗也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》樂首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "鐘鼓喈喈。管弦嚌嚌。或承之衰。",
+          "measure": "鐘鼓喈喈樂後悲也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》樂首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大樂無間。民神禽鳥之般。",
+          "measure": "大樂無間。無不懷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》樂首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "人嘻完暿。天之要期。",
+          "measure": "人嘻鬼嘻。稱樂畢也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》樂首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "嘻嘻自懼。亡後愆虞。",
+          "measure": "嘻嘻自懼。終自保也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》樂首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "極樂之機。不移日而悲。",
+          "measure": "極樂之機。信可悔也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》樂首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "name": "爭",
+      "tetragram": "𝌞",
+      "statement": "爭。陰氣汜施。不偏不頗。物輿爭訟。各遵其儀。",
+      "digits": {
+        "fang": 1,
+        "zhou": 3,
+        "bu": 3,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "爭不爭。隱冥。",
+          "measure": "爭不爭。道之素也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》爭首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "嚇河臞。",
+          "measure": "嚇河之臞。何可個也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》爭首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "爭射齦齦。",
+          "measure": "爭射齦齦。君讓鄰也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》爭首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "爭利。不酋貞。",
+          "measure": "小利不絕。正道乃昏也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》爭首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "爭於逵。利於無方。",
+          "measure": "爭幹逵。爭處中也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》爭首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "臂膊脛如。股腳瞋如。維身之疾。",
+          "measure": "臂膊脛如。臣大隆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》爭首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "爭於及矛革由。用亨于王前行。",
+          "measure": "幹矛之爭。衛君躬也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》爭首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "狼盈口。矢在其後。",
+          "measure": "狼盈口。不顧害也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》爭首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "兩虎相牙。知掣者全。",
+          "measure": "兩虎相牙。知所掣也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》爭首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "name": "務",
+      "tetragram": "𝌟",
+      "statement": "務。陰氣勉務。物咸若其心而揔其事。",
+      "digits": {
+        "fang": 1,
+        "zhou": 3,
+        "bu": 3,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "始務無方。小人亦用罔。",
+          "measure": "始務旡方。非小人所理也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》務首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "新鮮自求。珍潔精其芳。君子攸行。",
+          "measure": "新鮮自求。光於已也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》務首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "不拘不掣其心腐且敗。",
+          "measure": "不拘不掣。其體不全也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》務首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "見矢自升。利羽之朋。蓋戴事載。",
+          "measure": "矢及蓋道然也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》務首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "蜘蛛之務。不如蠶之緰。",
+          "measure": "蜘蛛之務。無益於人也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》務首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "華實芳若。用則臧若。",
+          "measure": "華芳用臧。利當年也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》務首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "喪其芳。無攸往。",
+          "measure": "喪其芳也。德以衰也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》務首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "中黃免於禍。貞。",
+          "measure": "黃中免禍。和之正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》務首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "務成自敗。雨成自隊。",
+          "measure": "務成自敗。非厥命也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》務首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "name": "事",
+      "tetragram": "𝌠",
+      "statement": "事。陽氣大勖昭職。物則信信各致其力。",
+      "digits": {
+        "fang": 1,
+        "zhou": 3,
+        "bu": 3,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "事無事。至無不事。",
+          "measure": "事無事以道行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》事首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "事在樞。不咎不𧩻。喪其哲符。",
+          "measure": "不咨不𧩻。其知亡也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》事首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "時往時來。間不容犛。",
+          "measure": "時時來。不知趣也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》事首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "男女事。不代之字。",
+          "measure": "男女事。非厥務也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》事首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "事其事。王假之食。",
+          "measure": "事其事職所任也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》事首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "任大自事。方來不救。",
+          "measure": "任大自事。奚可堪也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》事首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "丈人扶孤。豎子提壼。",
+          "measure": "丈人扶孤。小子知方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》事首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "女男事。十年不誨。",
+          "measure": "女男事。終家不亨也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》事首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "到耳順止。事貞。",
+          "measure": "到耳順止。逆聞順行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》事首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "name": "更",
+      "tetragram": "𝌡",
+      "statement": "更。陽氣既飛。變勢易形。物改其靈。",
+      "digits": {
+        "fang": 2,
+        "zhou": 1,
+        "bu": 1,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "冥化否貞。若性。",
+          "measure": "冥化否貞。少更方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》更首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "時七時九。軫轉其道。",
+          "measure": "時七時九。不失當也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》更首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "化白於泥。淄。",
+          "measure": "化白於泥變不明也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》更首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "更之小得。用無不利。",
+          "measure": "更之小得。民所望也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》更首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "童牛角馬。不今不古。",
+          "measure": "童牛角馬。變天常也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》更首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "入水載車。出水載杭。宜於於之更。",
+          "measure": "車杭出入其道更也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》更首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "更不更。以作病。",
+          "measure": "更不更。不能自臧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》更首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "駟馬跙跙。能更其禦。",
+          "measure": "駟馬跙跙。更禦乃良也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》更首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "不終其德。三歲見代。",
+          "measure": "不終之儀。不可久長也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》更首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "name": "斷",
+      "tetragram": "𝌢",
+      "statement": "斷。陽氣彊內而剛外。動而能有決斷。",
+      "digits": {
+        "fang": 2,
+        "zhou": 1,
+        "bu": 1,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "斷心滅斧。冥其規矩。",
+          "measure": "斷心滅斧。內自治也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斷首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "冥斷否。在塞耳。",
+          "measure": "冥斷否。中心疑也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斷首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "決其聾鼻至。利以治穢。",
+          "measure": "決其聾鼻至。利以有謀也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斷首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "斷我否。食非其有。恥。",
+          "measure": "斷我否。食可恥也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斷首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "大腹決。其骨脫。君子有斷。小人以活。",
+          "measure": "大腹決脫。斷的有理也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斷首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "決不決。爾仇不闊。乃後有鉞。",
+          "measure": "決不決。辜及其身也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斷首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "庚斷甲。我心孔碩。乃後有鑠。",
+          "measure": "庚斷甲。誼斷仁也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斷首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "勇侏之傠。盜蒙決夬。",
+          "measure": "盜蒙之決。妄斷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斷首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "斧刃蛾蛾。利匠人之貞。",
+          "measure": "蛾蛾之斧。利征亂也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斷首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "name": "毅",
+      "tetragram": "𝌣",
+      "statement": "毅。陽氣方良。毅然敢行。物信其志。",
+      "digits": {
+        "fang": 2,
+        "zhou": 1,
+        "bu": 1,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "懷威滿虛。",
+          "measure": "懷威滿虛。道德亡也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》毅首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "毅于心腹。貞。",
+          "measure": "毅于心腹。內堅剛也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》毅首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "戴威滿頭。君子不足。小人有餘。",
+          "measure": "戴威滿頭。小人所長也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》毅首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "君子說器。其言柔且毅。",
+          "measure": "君子說器。言有方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》毅首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "不田而轂。毅於楝祿。",
+          "measure": "不田而轂。食不當也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》毅首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "毅于棟柱。利安大主。",
+          "measure": "國任強也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》毅首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "觥羊之毅。鳴不類。",
+          "measure": "觥羊之毅。言不法也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》毅首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "毅于禍貞。君子攸名。",
+          "measure": "毅於禍貞。不可幽蔀也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》毅首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "豕希毅其牙。發以張弧。",
+          "measure": "豕希毅其牙。吏所獵也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》毅首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "name": "裝",
+      "tetragram": "𝌤",
+      "statement": "裝。陽氣雖大用事。微陰據下。裝而欲去。",
+      "digits": {
+        "fang": 2,
+        "zhou": 1,
+        "bu": 2,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "幽裝。莫見之行。",
+          "measure": "幽裝莫見。心己外也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》裝首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "哥鳥鵝慘於冰。翼彼南風。內懷其乘。",
+          "measure": "哥鳥鵝之慘。懷憂無快也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》裝首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "往其志。或承之喜。",
+          "measure": "往其志。遇所快也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》裝首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "軍鳥雞朝飛足卒於北。嚶嚶相和不輟食。",
+          "measure": "軍鳥雞朝飛。何足賴也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》裝首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "鴻裝於淄。飲食頤頤。",
+          "measure": "鴻裝于淄。大將得志也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》裝首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "經六衢。周九路。不限其行。賈。",
+          "measure": "經六衢。商旅事一也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》裝首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "裝無離。利征咎。",
+          "measure": "裝無離。禍且至也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》裝首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "季仲播軌。泣於道。用送厥往。",
+          "measure": "季仲播軌。送其死也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》裝首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "裝於昏。",
+          "measure": "裝于昏。尚可避也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》裝首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "name": "眾",
+      "tetragram": "𝌥",
+      "statement": "衆。陽氣信高懷齊。萬物宣明。嫭大衆多。",
+      "digits": {
+        "fang": 2,
+        "zhou": 1,
+        "bu": 2,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "冥兵始。火入耳。農輟穀。屍將班于田。",
+          "measure": "冥兵之始。始則不臧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》眾首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "兵無刃。師無陳。麟或嬪之。溫。",
+          "measure": "兵無刃。德服無方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》眾首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "軍或累車。丈人摧孥。內蹈之瑕。",
+          "measure": "軍或累車。廟戰內傷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》眾首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "虎虓振廞。豹勝其私。否。",
+          "measure": "虎虓振廞。如鷹之楊也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》眾首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "躆戰喈喈。若熊若螭。",
+          "measure": "躆戰喈喈。恃力作王也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》眾首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大兵雷霆。震其耳。維用詘腹。",
+          "measure": "大兵雷霆。威震無疆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》眾首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "旌旗絓羅。幹銊蛾蛾。師孕唁之哭且目買。",
+          "measure": "旌旗絓羅。大恨民也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》眾首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "兵衰衰。見其病。不見輿屍。",
+          "measure": "兵衰衰。不血刃也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》眾首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "斧刃缺，其柯折，可以止，不可以伐，往血。",
+          "measure": "，「刃缺」「柯折」、將不足往也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》眾首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "name": "密",
+      "tetragram": "𝌦",
+      "statement": "密。陽乞親天。萬物丸蘭。咸密無間。",
+      "digits": {
+        "fang": 2,
+        "zhou": 1,
+        "bu": 2,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "窺之無間。大幽之門。",
+          "measure": "窺之無間。密無方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》密首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "不密不比。我心卽次。",
+          "measure": "不密不比。違厥鄉也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》密首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "密於親。利以作人。",
+          "measure": "密于親。爲利臧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》密首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "密於腥臊。三日不覺。殽。",
+          "measure": "密於腥臊。小惡通也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》密首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "密密不罅。嬪於天。",
+          "measure": "密密不罅。並天功也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》密首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大惡之比。或益之恤。",
+          "measure": "大惡之比。匹異同也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》密首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "密有口。小鰓。大君在。無後。",
+          "measure": "密口小鰓。賴君逹也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》密首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "琢齒依齦。三歲無君。",
+          "measure": "琢齒依齦。君自撥也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》密首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "密禍之比，先下後得其死。",
+          "measure": "密禍之比、終不可奪也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》密首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "name": "親",
+      "tetragram": "𝌧",
+      "statement": "親。陽方仁愛。全真敦篤。物咸親睦。",
+      "digits": {
+        "fang": 2,
+        "zhou": 1,
+        "bu": 3,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "親非其膚。其志齦齬。",
+          "measure": "親非其膚。中心閑也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》親首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "孚其內。其志資戚。",
+          "measure": "孚其內。人莫間也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》親首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "螟蛉不屬。蜾臝取之。不迓漁侮。",
+          "measure": "螟蛉不屬。失其體也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》親首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "賓親於禮。飲食幾幾。",
+          "measure": "賓親於禮。賓主偕也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》親首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "厚不厚。比人將走。",
+          "measure": "厚不厚。失類無方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》親首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "厚厚。君子秉鬥。",
+          "measure": "厚厚君子。得人無疆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》親首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "高亢其絲。庳於從事。",
+          "measure": "位高事庳。德不能也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》親首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "肺附幹餱。其幹己良。君子攸弜。",
+          "measure": "肺附之行。不我材也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》親首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "童親不貞。",
+          "measure": "童親不貞。還自荄也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》親首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "name": "斂",
+      "tetragram": "𝌨",
+      "statement": "斂。陽氣大滿於外。微陰小斂於內。",
+      "digits": {
+        "fang": 2,
+        "zhou": 1,
+        "bu": 3,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "小斂不貨。利用安人正國。",
+          "measure": "小斂不貨。其道富也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斂首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "墨斂韱韱。我匪貞。",
+          "measure": "墨斂韱韱。非所以無也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斂首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "見小勿用。以我扶疏。",
+          "measure": "見小勿用。俟我大也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斂首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "斂利小刑。小進大退。",
+          "measure": "斂利小刑。其政退也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斂首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "畜盤而衍。繭純于田。",
+          "measure": "畜盤繭純。不奪時也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斂首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "閔而綿而。作大元而。小人不戒。",
+          "measure": "閔綿之戒。不識微也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斂首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "夫牽于車。妻爲剝荼。利於王姑。不利公家。病。",
+          "measure": "牽車剝荼。斂之資也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斂首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "大斂大顛。",
+          "measure": "大斂之顛。所斂非也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斂首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "斂于時。利圉極菑。",
+          "measure": "斂于時。奚可幾也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》斂首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "name": "彊",
+      "tetragram": "𝌩",
+      "statement": "彊。陽氣純剛幹幹。萬物莫不彊梁。",
+      "digits": {
+        "fang": 2,
+        "zhou": 1,
+        "bu": 3,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "彊中否貞。無攸用。",
+          "measure": "彊中否貞。不可與謀也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》彊首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "鳳鳥于飛。修其羽。君子于辰。終莫之圉。",
+          "measure": "鳳鳥于飛。君子得時也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》彊首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "柱不中。梁不隆。大廈微。",
+          "measure": "柱不中。不能正基也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》彊首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "爰聰爰明。左右壃壃。",
+          "measure": "爰聰爰明庶士方來也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》彊首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "君子彊梁以德。小人強梁以力。",
+          "measure": "小人彊梁。得位益憂也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》彊首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "克我彊梁。于天無疆。",
+          "measure": "克我強梁。大美無基也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》彊首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "金剛肉柔。血流于田。",
+          "measure": "金剛肉柔。法太傷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》彊首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "彊其衰。勉其弱。",
+          "measure": "彊其衰。勉白強也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》彊首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "太山撥。梁柱折。其人顛且蹶。",
+          "measure": "山撥梁折。終以猛也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》彊首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "name": "睟",
+      "tetragram": "𝌪",
+      "statement": "睟。陽氣袀睟清明。物咸重光。保厥昭陽。",
+      "digits": {
+        "fang": 2,
+        "zhou": 2,
+        "bu": 1,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "睟於內。清無穢。",
+          "measure": "睟於內。清無穢也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》睟首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "冥駁冒睟。胹於中。",
+          "measure": "冥駁冒睟。中自應也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》睟首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "目上於天。耳下於淵。恭。",
+          "measure": "目上耳下。聰察極也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》睟首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "小人慕睟。失祿貞。",
+          "measure": "小人慕睟。道不得也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》睟首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "睟于幽黃。元貞無方。",
+          "measure": "睟于幽黃。正地則也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》睟首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大睟承愆。易。",
+          "measure": "大睟承愆。小人不克也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》睟首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "睟辰愆。君子補愆。",
+          "measure": "睟辰愆。善補過也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》睟首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "睟惡無善。",
+          "measure": "睟惡無善。終不可佐也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》睟首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "睟終永初。貞。",
+          "measure": "睟終之貞。誠可嘉也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》睟首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "name": "盛",
+      "tetragram": "𝌫",
+      "statement": "盛。陽氣隆盛充塞。物窴然盡滿厥意。",
+      "digits": {
+        "fang": 2,
+        "zhou": 2,
+        "bu": 1,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "盛不墨。失冥德。",
+          "measure": "盛不墨。中不自克也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》盛首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "作不恃。克大有。",
+          "measure": "作不恃。稱玄德也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》盛首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "懷利滿匈。不利大公。",
+          "measure": "懷利滿匈。營利門也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》盛首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "小盛臣臣。大人之門。",
+          "measure": "小盛臣臣。事仁賢也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》盛首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "何福滿肩。提禍揮揮。",
+          "measure": "何福提禍。小人之道也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》盛首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "天賜之光。大開之疆。于謙有慶。",
+          "measure": "天賜之光。謙大有也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》盛首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "乘火寒泉至。",
+          "measure": "乘火寒泉。禍不遠也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》盛首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "挹于滿熒。幾後之傾。",
+          "measure": "挹于滿。幾不免也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》盛首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "極盛不救。禍降自天。",
+          "measure": "極盛不救。天道反也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》盛首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "name": "居",
+      "tetragram": "𝌬",
+      "statement": "居。陽方踞膚赫赫。爲物城郭。萬物咸度。",
+      "digits": {
+        "fang": 2,
+        "zhou": 2,
+        "bu": 1,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "匪譽匪咎。克守厥家。",
+          "measure": "匪譽厞咎。其道常也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》居首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "家無壺。婦承之姑。或洗之塗。",
+          "measure": "家無壺。無以相承也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》居首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "長幼序。子克父。",
+          "measure": "子克父。乃能有興也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》居首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "見豕右堂。狗緊之迒。",
+          "measure": "見豕在堂。其體不慶也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》居首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "舳艫調安。利富貞。",
+          "measure": "舳艫安何。順其疆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》居首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "外其井竈。三歲見背。",
+          "measure": "外其井竈。三歲不享也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》居首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "老父擐車。少女提壺。利考家。",
+          "measure": "老父擐車。其體乃壯也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》居首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "反其幾。雙其朼。其家不旨。",
+          "measure": "反幾雙朼。家用不臧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》居首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "株生蘗。其種不絕。",
+          "measure": "株生蘗。其類乃長也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》居首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "name": "法",
+      "tetragram": "𝌭",
+      "statement": "法。陽氣高懸厥法。物仰其墨。莫不被則。",
+      "digits": {
+        "fang": 2,
+        "zhou": 2,
+        "bu": 2,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "造法不法。",
+          "measure": "造法不法。不足用也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》法首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "摹法以中。克。",
+          "measure": "摹法以中。衆之所共也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》法首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "準繩不甫。亡其規矩。",
+          "measure": "準繩不甫。其用爽也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》法首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "準繩規矩。莫違我施。",
+          "measure": "準繩規矩。由身行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》法首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "繘陸陸。缾窴腹。井潢洋。終不得食。",
+          "measure": "缾窴腹。非學方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》法首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "于紀於綱。示以貞光。",
+          "measure": "于紀於綱。大統明也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》法首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "密綱離於淵。不利於鱗。",
+          "measure": "密綱離淵。苛法張也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》法首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "正彼有辜。格我無邪。",
+          "measure": "正彼有辜。歐而至也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》法首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "井無干。水直衍。匪溪匪穀。終於愆。",
+          "measure": "井無干。法妄恣也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》法首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "name": "應",
+      "tetragram": "𝌮",
+      "statement": "應。陽氣極于上。陰信萌乎下上。下相應。",
+      "digits": {
+        "fang": 2,
+        "zhou": 2,
+        "bu": 2,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "六幹羅如。五枝離如。",
+          "measure": "六幹羅如。附離君也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》應首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "上曆施之。下律和之。非則否。",
+          "measure": "上施下和。璣匪其真也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》應首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "一從一橫。天綱罠罠。",
+          "measure": "一從一橫。經緯陳也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》應首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "援我罘罟。絓羅於野。至。",
+          "measure": "援我罘罟。不能以仁也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》應首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "龍翰于天。貞栗其鱗。",
+          "measure": "龍翰之栗。極懼墜也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》應首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "熾承於天。冰萌於地。",
+          "measure": "承天萌地。陽始退也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》應首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "日強其衰。應蕃貞。",
+          "measure": "日疆其衰。惡敗類也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》應首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "極陽征陰。不移日而應。",
+          "measure": "極陽征陰。應其發也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》應首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "元離之極。君子應以大稷。",
+          "measure": "元離之極。不可遏也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》應首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "name": "迎",
+      "tetragram": "𝌯",
+      "statement": "迎。陰氣誠形乎下。物咸遡而迎之。",
+      "digits": {
+        "fang": 2,
+        "zhou": 2,
+        "bu": 2,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "迎他匪並。無貞有邪。",
+          "measure": "迎他匪應。緋所與並也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》迎首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "蛟潛於淵。陵卵化之。人或陰言。百姓和之。",
+          "measure": "蛟潛之化。中精誠也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》迎首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "精微往來。妖先靈覺。",
+          "measure": "精微往來。妖咎征也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》迎首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "裳有衣襦。男子目珠。婦人啑鈎。貞。",
+          "measure": "裳有衣襦。陰感陽也。也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》迎首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "黃乘否貞。",
+          "measure": "黃乘否貞。不可與朋也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》迎首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "玄黃相迎。其意感感。",
+          "measure": "玄黃相迎。以類應也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》迎首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "遠之𥅠。近之掊。迎父迦逅。",
+          "measure": "遠𥅠近掊。失父類也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》迎首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "見血入門。捬迎中庭。",
+          "measure": "見血入門。以賢自衛也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》迎首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "濕迎床足。累於嬙屋。",
+          "measure": "濕迎床足。顛在內也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》迎首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "name": "遇",
+      "tetragram": "𝌰",
+      "statement": "遇。陰氣始來。陽氣始往。往來相逢。",
+      "digits": {
+        "fang": 2,
+        "zhou": 2,
+        "bu": 3,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "幽遇神及師。夢貞。",
+          "measure": "幽遇神。思得理也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》遇首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "衝衝兒遇。不定之諭。",
+          "measure": "衝衝兒遇。不肖子也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》遇首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "不往不來。得士女之貞。",
+          "measure": "不往不來。士女則也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》遇首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "㒁㒁。兌人遇雨。曆。",
+          "measure": "兌人遇雨。還自賊也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》遇首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "田遇禽。人莫之禁。",
+          "measure": "田遇禽。誠可勉也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》遇首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "俾蛛罔。罔遇蠭。利雖大。不得從。",
+          "measure": "俾之罔。害不遠也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》遇首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "振其角。君父遇辱。匪正命。",
+          "measure": "振其角。直道行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》遇首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "兩兕鬥。一角亡。不勝喪。",
+          "measure": "兩兕鬥。亡角喪也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》遇首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "或氐其角。遇下毀足。",
+          "measure": "或氐其角。何可當也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》遇首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "name": "竈",
+      "tetragram": "𝌱",
+      "statement": "竈。陰雖沃而灑之。陽猶熱而龢之。",
+      "digits": {
+        "fang": 2,
+        "zhou": 2,
+        "bu": 3,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "竈無實。乞於鄰。",
+          "measure": "竈無實。有虛名也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》竈首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "黃鼎介。其中裔。不飲不食。孚無害。",
+          "measure": "黃鼎介。中廉貞也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》竈首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "竈無薪。黃金瀕。",
+          "measure": "竈無薪。有不用也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》竈首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "鬲實之食。得其勞力。",
+          "measure": "鬲實之食。時我奉也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》竈首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "鼎大可觴。不齊不荘。",
+          "measure": "鼎大可觴。饗無意也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》竈首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "五味龢調如美如。大人之饗。",
+          "measure": "味龢之饗。宰輔事也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》竈首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "脂牛正肪。不濯釜而烹。則歐歍之疾至。",
+          "measure": "脂牛歐歍。不絜志也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》竈首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "食其委。雖噭不毀。",
+          "measure": "食其委。蒙厥德也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》竈首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "竈滅其火。唯家之禍。",
+          "measure": "竈滅其火國之賊也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》竈首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "name": "大",
+      "tetragram": "𝌲",
+      "statement": "大。陰虛在內。陽蓬其外。物與盤蓋。",
+      "digits": {
+        "fang": 2,
+        "zhou": 2,
+        "bu": 3,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "淵潢洋。包無方。冥。",
+          "measure": "淵潢洋。資裹無方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》大首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "大其慮。躬自鑢。",
+          "measure": "大其慮。爲思所傷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》大首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "大不大。利以成大。",
+          "measure": "大不大。以小作基也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》大首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "大其門郊。不得其刀。鳴虛。",
+          "measure": "大其門郊。實去名來也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》大首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "包荒以中。克。",
+          "measure": "包荒以中。督九夷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》大首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大失小。多失少。",
+          "measure": "大失小。禍由微也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》大首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "大奢迂。自削以觚。或益之餔。",
+          "measure": "奢迂斥削。能自非也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》大首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "豐牆峭址。三歲不築。崩。",
+          "measure": "豐牆峭址。崩不遲也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》大首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "丈佟以蔑。否出天外。",
+          "measure": "大終以蔑。小爲大資也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》大首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "name": "廓",
+      "tetragram": "𝌳",
+      "statement": "廓。陰氣瘱而怠之。陽猶恢而廓之。",
+      "digits": {
+        "fang": 2,
+        "zhou": 3,
+        "bu": 1,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "廓之恢之。不正其基。",
+          "measure": "廓之恢之。始基傾也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》廓首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "金幹玉楨。廓於城。",
+          "measure": "金幹玉楨。蕃輔正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》廓首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "廓無子。室石婦。",
+          "measure": "廓無子。焉得後生也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》廓首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "恢其門戶。用圉寇虜。",
+          "measure": "恢其門戶。大經營也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》廓首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "天門大開。恢堂之階。或生之差。",
+          "measure": "天門大開。德不能滿堂也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》廓首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "維豐維崇。百辟馮馮。伊德攸興。",
+          "measure": "維豐維崇。茲太平也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》廓首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "外大杚。其中失。君子至野。小人入宅。",
+          "measure": "外大杚。中無人也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》廓首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "廓其外。虛其內。利鼓鉦。",
+          "measure": "廓外虛內。乃能有聞也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》廓首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "極廓于高庸。三歲無童。",
+          "measure": "極廓高庸。終無所臣也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》廓首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "name": "文",
+      "tetragram": "𝌴",
+      "statement": "文。陰斂其質。陽散其文。文質班班。萬物粲然。",
+      "digits": {
+        "fang": 2,
+        "zhou": 3,
+        "bu": 1,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "袷襀何縵。玉貞。",
+          "measure": "袷隤何縵。文在內也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》文首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "文蔚質否。",
+          "measure": "文蔚質否。不能俱睟也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》文首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "大文彌樸。孚似不足。",
+          "measure": "大文彌朴。質有餘也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》文首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "斐如邠如。虎豹文如。匪天之享。否。",
+          "measure": "斐邠之否。奚足譽也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》文首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "炳如彪如。尚文昭如。車服庸如。",
+          "measure": "彪如在上。天文炳也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》文首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "鴻文無范恣於川。",
+          "measure": "鴻文無範。恣意往也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》文首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "雉之不祿。而雞藎穀。",
+          "measure": "雉之不祿。難幽養也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》文首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "雕韱縠布。亡于時文則亂。",
+          "measure": "雕韱縠布。徒費日也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》文首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "上九",
+          "original": "極文密密。易以黼黻。",
+          "measure": "極文之易。當以質也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》文首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "name": "禮",
+      "tetragram": "𝌵",
+      "statement": "禮。陰在下而陽在上。上下正體。物與有禮。",
+      "digits": {
+        "fang": 2,
+        "zhou": 3,
+        "bu": 1,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "履于跂。後其祖裲。",
+          "measure": "履於歧。退其親也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》禮首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "目穆穆。足肅肅。乃貫以棘。",
+          "measure": "穆穆肅肅。敬出心也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》禮首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "畫象成形。孚無成。",
+          "measure": "畫象成形。非其真也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》禮首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "孔鴈之儀。利用登階。",
+          "measure": "孔鴈之儀。可法則也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》禮首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "懷其違。折其匕。過喪錫九矢。",
+          "measure": "懷違折匕。貶其祿也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》禮首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "魚鱗差之。乃大施之。帝用登於天。",
+          "measure": "魚鱗差之。貴賎位也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》禮首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "出禮不畏。入畏。",
+          "measure": "出禮不畏。人所棄也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》禮首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "冠戚月醜履全履。",
+          "measure": "冠戚履賎。不可不上也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》禮首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "戴無首。焉用此九。",
+          "measure": "無首之戴。焉所往也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》禮首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "name": "逃",
+      "tetragram": "𝌶",
+      "statement": "逃。陰乞章強。陽氣潛退。萬物將亡。",
+      "digits": {
+        "fang": 2,
+        "zhou": 3,
+        "bu": 2,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "逃水之夷。滅其創迹。",
+          "measure": "逃水之夷。迹不創也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》逃首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "心惕惕。足金舄。不志溝壑。",
+          "measure": "心惕惕。義不將也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》逃首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "兢其股。鞭其馬。寇望其戶。逃利。",
+          "measure": "兢股鞭馬。近有見也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》逃首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "喬木維摐。飛鳥過之。或止降。",
+          "measure": "喬木之鳥。欲止則降。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》逃首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "見鷕踤于林。獺入於淵。征。",
+          "measure": "見鷕及獺。深居逃凶也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》逃首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "多田不婁。費我膎功。",
+          "measure": "多田不婁。費力亡功也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》逃首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "見於累。後乃克飛。",
+          "measure": "見於累。幾不足高也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》逃首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "頸加於矰。維糸羽其繩。",
+          "measure": "頸加維糸羽。毋自勞也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》逃首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "利逃餅跰。盜德嬰城。",
+          "measure": "盜德嬰城。何至逃也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》逃首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "name": "唐",
+      "tetragram": "𝌷",
+      "statement": "唐。陰氣茲來。陽氣茲往。物且盪盪。",
+      "digits": {
+        "fang": 2,
+        "zhou": 3,
+        "bu": 2,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "唐于內。勿作厲。",
+          "measure": "唐於內。無執守也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唐首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "唐處冥。利用東征。",
+          "measure": "唐冥之利。利明道也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唐首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "唐素不貞。亡彼瓏玲。",
+          "measure": "亡彼瓏玲。非爾所也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唐首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "唐無適。道義之辟。",
+          "measure": "唐無適。惟義予也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唐首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "奔鹿懷鼷。得不訾。",
+          "measure": "奔鹿懷鼷。不足功也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唐首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "唐不獨足。代天班祿。",
+          "measure": "唐不獨足。無私容也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唐首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "弋彼三飛。明明於征。終日不歸。",
+          "measure": "弋彼三飛。適無所從也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唐首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "唐收祿。社鬼輟哭。或得其沐。",
+          "measure": "唐收祿。複亡也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唐首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "明珠彈於飛肉。其得不復。",
+          "measure": "明珠彈肉。費不當也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唐首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "name": "常",
+      "tetragram": "𝌸",
+      "statement": "常。陰以知臣。陽以知辟。君臣之道。萬世不易。",
+      "digits": {
+        "fang": 2,
+        "zhou": 3,
+        "bu": 2,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "戴神墨。履良式。以一耦萬。終不稷。",
+          "measure": "戴神墨。體一形也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》常首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "內常微女。貞厲。",
+          "measure": "內常微女。不正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》常首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "日常其得。三歲不食。",
+          "measure": "日常其德。君道也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》常首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "月不常。或失之行。",
+          "measure": "月不常。臣失行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》常首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "其從其橫。天地之常。",
+          "measure": "其從其橫。君臣常也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》常首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "得七而九。懦撓其剛。不克其常。",
+          "measure": "得七而九。棄盛乘衰也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》常首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "滔滔往來。有常衰如。克承貞。",
+          "measure": "滔滔往來。以正承非也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》常首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "常疾不疾。咎成不詰。",
+          "measure": "常疾不疾。不能自治也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》常首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "疾其疾。巫醫不失。",
+          "measure": "疾其疾。能自醫也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》常首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "name": "度",
+      "tetragram": "𝌹",
+      "statement": "度。陰氣日躁。陽氣日舍。躁躁舍舍各得其度。",
+      "digits": {
+        "fang": 2,
+        "zhou": 3,
+        "bu": 3,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "中度獨失。",
+          "measure": "度獨失。不能有成也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》度首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "澤不舍。冥中度。",
+          "measure": "澤不舍。乃能有正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》度首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "小度差差。大攋之階。",
+          "measure": "小度差差。大度傾也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》度首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "幹楨利於城。",
+          "measure": "幹楨之利。利經營也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》度首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "幹不幹。攋于營。",
+          "measure": "幹不幹。不能有寧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》度首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大度檢檢。於天示象。垂其範。",
+          "measure": "大度檢檢垂象貞也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》度首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "不度規之。鬼即訾之。",
+          "measure": "不度規之。明察笑也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》度首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "石赤不奪。節士之必。",
+          "measure": "石赤不奪。可與有要也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》度首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "積差之貸。十年不復。",
+          "measure": "積差之貸。不得造也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》度首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "name": "永",
+      "tetragram": "𝌺",
+      "statement": "永。陰以武取。陽以文與。道可長久。",
+      "digits": {
+        "fang": 2,
+        "zhou": 3,
+        "bu": 3,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "不替不爽。長子之常。",
+          "measure": "不替不爽。永宗道也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》永首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "內懷替爽。永矢貞祥。",
+          "measure": "內懷替爽。安可久也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》永首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "永其道。未得無咎。",
+          "measure": "永其道。誠可保也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》永首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "子序不序。先賓永失主。",
+          "measure": "子序不序。非永方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》永首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "三綱得於中極。天永厥福。",
+          "measure": "三綱之永。其道長也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》永首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大永於福。反虛庭。入於酋冥。",
+          "measure": "大永於福。福反亡也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》永首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "老木生蒔。永以纏其所無。",
+          "measure": "老木生蒔。永厥體也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》永首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "永不軌。凶亡流於後。",
+          "measure": "永不軌。其命劑也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》永首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "永終馴首。",
+          "measure": "永終馴首。長愷悌也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》永首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "name": "昆",
+      "tetragram": "𝌻",
+      "statement": "昆。陰將離之。陽尚昆之。昆道尚同。",
+      "digits": {
+        "fang": 2,
+        "zhou": 3,
+        "bu": 3,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "昆于黑。不知白。",
+          "measure": "昆于黑。不可謂人也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》昆首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "白黑菲菲。三禽一角同尾。",
+          "measure": "三禽一角。無害心也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》昆首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "昆于白。失不黑。無際一尾三角。",
+          "measure": "昆白不黑。不相親也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》昆首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "鳥託巢於菆。人寄命於公。",
+          "measure": "鳥託巢。公無貧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》昆首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "穀矢疏數。衆犛毀玉。",
+          "measure": "谷矢疏數。奚足旬也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》昆首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "昆于井市。文車同軌。",
+          "measure": "昆于井市。同一倫也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》昆首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "蓋偏不覆。晏雨不救。",
+          "measure": "蓋偏不覆。德不均也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》昆首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "昆於危難。乃覆之安。",
+          "measure": "危難之安。素施仁也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》昆首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "昆於死。棄寇遺。",
+          "measure": "昆於死。棄厥身也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》昆首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "name": "減",
+      "tetragram": "𝌼",
+      "statement": "減。陰氣息。陽氣消。陰盛陽衰。萬物以微。",
+      "digits": {
+        "fang": 3,
+        "zhou": 1,
+        "bu": 1,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "善減不減。冥。",
+          "measure": "善減不減。常自沖也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》減首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "心減自中。以形於身。",
+          "measure": "心減形身。困諸中也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》減首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "減其儀。利用光於階。",
+          "measure": "減其儀。欲自禁也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》減首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "減于艾。貶其位。",
+          "measure": "減于艾。無以蒞衆。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》減首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "減黃貞。下承于上。寧。",
+          "measure": "減黃貞。臣道丁也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》減首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "幽闡積。不減不施。石。",
+          "measure": "幽闡不施。澤不平也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》減首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "減其疾。損其恤。厲不至。",
+          "measure": "減其疾。不至危也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》減首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "瀏漣漣。減於生根。",
+          "measure": "瀏漣之減。生根毀也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》減首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "減終。利用登於西山。臨於大川。",
+          "measure": "減終之登。誠可爲也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》減首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "name": "唫",
+      "tetragram": "𝌽",
+      "statement": "唫。陰不之化。陽不之施。萬物各唫。",
+      "digits": {
+        "fang": 3,
+        "zhou": 1,
+        "bu": 1,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "唫不予。丈夫婦處。",
+          "measure": "唫不予。人所違也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唫首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "唫於血。資幹骨。",
+          "measure": "唫於血。臞自肥也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唫首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "貌不交。口唭凝。唫無辭。",
+          "measure": "貌不交。人道微也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唫首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "唫其穀。不振不俗。累老及族。",
+          "measure": "唫其穀。不得相希也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唫首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "不中不督。腐蠹之嗇。",
+          "measure": "不中不督。其唫非也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唫首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "泉原洋洋。唫於丘園。",
+          "measure": "泉園之唫。不可譏也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唫首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "唫于體。黃肉毀。",
+          "measure": "唫於體。骨肉傷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唫首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "唫遇禍。禱以牛。解。",
+          "measure": "唫遇禍。大費當也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唫首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "唫不雨。孚幹脯。",
+          "measure": "唫不雨。何可望也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》唫首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "name": "守",
+      "tetragram": "𝌾",
+      "statement": "守。陰守戶。陽守門。物莫相干。",
+      "digits": {
+        "fang": 3,
+        "zhou": 1,
+        "bu": 1,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "閉朋牖。守元有。",
+          "measure": "閉朋牖。善持有也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》守首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "迷自守。不如一之有。",
+          "measure": "迷自守。沖無所以也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》守首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "無喪無得。往來默默。",
+          "measure": "無喪無得。守厥故也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》守首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "象艮有守。",
+          "measure": "象艮之守。廉無個也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》守首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "守中以和。要侯貞。",
+          "measure": "守中以和。侯之素也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》守首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "車案軔。圭璧塵。",
+          "measure": "車案軔。不接鄰也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》守首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "群陽不守。男子之貞。",
+          "measure": "群陽不守。守貞信也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》守首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "臼無杵。其碓舉。天陰不雨。白日毀暑。",
+          "measure": "臼無杵。其守貧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》守首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "輿荼有守。辭于盧首。不殆。",
+          "measure": "輿荼有守。故愈新也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》守首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "name": "翕",
+      "tetragram": "𝌿",
+      "statement": "翕。陰來逆變。陽往順化。物退降集。",
+      "digits": {
+        "fang": 3,
+        "zhou": 1,
+        "bu": 2,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "狂沖於冥。翕其志。雖欲梢搖。天不之茲。",
+          "measure": "狂沖於冥。天未輿也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》翕首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "翕冥中。射貞。",
+          "measure": "翕冥中。正予也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》翕首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "翕食嘬嘬。",
+          "measure": "翕食嘬嘬。利如舞也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》翕首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "翕其羽。利用舉。",
+          "measure": "翕其羽。朋友助也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》翕首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "翕其腹。辟穀。",
+          "measure": "翕其腹。誹所以譽也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》翕首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "黃心鴻翼。翕於天。",
+          "measure": "黃心鴻翼。利得輔也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》翕首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "翕繳惻惻。",
+          "measure": "翕繳惻惻。被離害也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》翕首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "揮其罦。絕其羂。殆。",
+          "measure": "揮罦絕羂。危得遂也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》翕首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "揮其角。維用抵族。",
+          "measure": "揮其角。殄厥類也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》翕首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "name": "聚",
+      "tetragram": "𝍀",
+      "statement": "聚。陰氣收聚。陽不禁禦。物相崇聚。",
+      "digits": {
+        "fang": 3,
+        "zhou": 1,
+        "bu": 2,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "鬼神以無靈。",
+          "measure": "鬼神無靈。形不見也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》聚首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "燕聚嘻嘻。",
+          "measure": "燕聚嘻嘻。樂淫愆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》聚首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "宗其高年。群鬼之門。",
+          "measure": "宗其高年。鬼待敬也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》聚首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "牽羊示于叢社。執圭信其左股。野。",
+          "measure": "牽羊于叢。不足榮也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》聚首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "鼎血之蕕。九宗之好。乃後有孚。",
+          "measure": "鼎血之蕕。信王命也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》聚首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "畏其鬼。尊其體。狂作眯淫。亡。",
+          "measure": "畏鬼之狂。過其正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》聚首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "竦萃於丘塚。",
+          "measure": "竦萃丘塚。禮不廢也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》聚首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "鴟鳩在林。坺吠吠彼衆禽。",
+          "measure": "鴟鳩在林。衆所吠也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》聚首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "垂涕累鼻。聚家之彙。",
+          "measure": "垂涕累鼻。時命絕也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》聚首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "name": "積",
+      "tetragram": "𝍁",
+      "statement": "積。陰將大閉。陽尚小開。山川藪澤。萬物攸歸。",
+      "digits": {
+        "fang": 3,
+        "zhou": 1,
+        "bu": 2,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "冥積否。作明基。",
+          "measure": "冥積否。始而在惡也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》積首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "積不用。而至於大用。君子介心。",
+          "measure": "積不用。不可規度也",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》積首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "積石不食。費其勞力。",
+          "measure": "積石不食。無可獲也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》積首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "君子積善。至於車耳。",
+          "measure": "君子積善。至於蕃也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》積首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "藏不滿。盜不贏。",
+          "measure": "藏滿盜贏。還自損也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》積首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大滿碩施。得人無亢。",
+          "measure": "大滿碩施。人所來也",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》積首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "魁而顔而。玉帛班而。決欲招寇。",
+          "measure": "魁而顔而。盜之招也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》積首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "積善辰禍。維先之罪。",
+          "measure": "積善辰禍。非己辜也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》積首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "小人積非。至於苗裔。",
+          "measure": "小人積非。禍所骫也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》積首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "name": "飾",
+      "tetragram": "𝍂",
+      "statement": "飾。陰白陽黑。分行厥職。出入有飾。",
+      "digits": {
+        "fang": 3,
+        "zhou": 1,
+        "bu": 3,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "言不言。不以言。",
+          "measure": "言不言。默而信也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》飾首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "無質飾。先文後失服。",
+          "measure": "無資先文。失貞也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》飾首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "吐黃舌。拑黃聿。利見哲人。",
+          "measure": "舌聿之利。利見知人也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》飾首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "利舌哇哇。商兒之真。",
+          "measure": "哇哇之真。利於商也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》飾首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "下言如水。實以天牝。",
+          "measure": "下言如水。能自沖也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》飾首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "言無追如。抑亦飛如。大人震風。",
+          "measure": "言無追如。抑亦揚也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》飾首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "不丁言時。微於辭。見上疑。",
+          "measure": "不丁言時。何可章也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》飾首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "蛁鳴喁喁。血出其口。",
+          "measure": "蛁鳴喁喁。口自傷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》飾首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "白舌于于。屈于根。君子否信。",
+          "measure": "白舌于於。誠可長也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》飾首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "name": "疑",
+      "tetragram": "𝍃",
+      "statement": "疑。陰陽相磑。物咸雕離。若是若非。",
+      "digits": {
+        "fang": 3,
+        "zhou": 1,
+        "bu": 3,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "疑恛恛。失貞矢。",
+          "measure": "不正之疑。何可定也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》疑首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "疑自反。孚不遠。",
+          "measure": "疑自反。反清靜也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》疑首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "疑彊昭，受茲閔閔。于其心祖。",
+          "measure": "疑彊昭。中心冥也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》疑首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "疑考舊。遇貞孚。",
+          "measure": "疑考舊。先問也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》疑首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "赨黃疑金中。",
+          "measure": "赨黃疑中。邪正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》疑首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "誓貞可聽。疑則有誠。",
+          "measure": "誓貞可聽。明王命也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》疑首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "鬼魂疑貞厲，嚘鳴。弋木之鳥。射穴之狐。反目耳。厲。",
+          "measure": "鬼魂疑之。誠不可信也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》疑首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "顛疑遇幹客。三歲不射。",
+          "measure": "顛疑遇幹客。甚足敬也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》疑首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "疑無信。控弧擬麋。無。",
+          "measure": "疑無信。終無所名也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》疑首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "name": "視",
+      "tetragram": "𝍄",
+      "statement": "視。陰成魄。陽成妣。物之形貌咸可視。",
+      "digits": {
+        "fang": 3,
+        "zhou": 1,
+        "bu": 3,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "內其明。不用其光。",
+          "measure": "內其明。自窺深也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》視首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "君子視內。小人視外。",
+          "measure": "小人視外。不能見心也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》視首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "視其德。可以幹王之國。",
+          "measure": "視德之幹。乃能有全也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》視首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "粉其題頯。雨其渥須。視無姝。",
+          "measure": "粉題雨須。不可忍瞻也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》視首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "鸞鳳紛如。厥德睴如。",
+          "measure": "鸞鳳紛如。德光皓也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》視首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "素車翠蓋。維視之害。貞。",
+          "measure": "素車翠蓋。徒好外也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》視首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "視其瑕。無穢。",
+          "measure": "視其瑕。能自矯也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》視首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "翡翠於飛。離其翼。狐鼦之毛。躬之賊。",
+          "measure": "翡翠狐鼦。好作咎也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》視首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "日沒其光。賁於東方。用視厥始。",
+          "measure": "日沒賁東。終顧始也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》視首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "name": "沈",
+      "tetragram": "𝍅",
+      "statement": "沈。陰懷于陽。陽懷于陰。志在玄宮。",
+      "digits": {
+        "fang": 3,
+        "zhou": 2,
+        "bu": 1,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "沈耳于閨。不聞貞。",
+          "measure": "沈耳於閨。失德體也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》沈首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "沈視白自見。賢於眇之眄。",
+          "measure": "沈視之見。得正美也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》沈首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "沈於美。失貞矢。",
+          "measure": "沈於美。作聾盲也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》沈首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "宛雛沈視。食苦貞。",
+          "measure": "宛雛沈視。擇食方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》沈首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "雕鷹高翔。沈其腹。好憴惡粥。",
+          "measure": "雕鷹高翔。在腐糧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》沈首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "見粟如累。明。利以正于王。",
+          "measure": "見粟如累。其道明也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》沈首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "離如婁如。赤肉鴟梟。厲。",
+          "measure": "離婁赤肉。食不臧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》沈首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "盼得其藥。利征。",
+          "measure": "盼得其藥。利征邁也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》沈首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "血如剛。沈於顙。前屍後喪。",
+          "measure": "血剛沈顙。終以貪敗也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》沈首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "name": "內",
+      "tetragram": "𝍆",
+      "statement": "內。陰去其內而在乎外。陽去其外而在乎內。萬物之既。",
+      "digits": {
+        "fang": 3,
+        "zhou": 2,
+        "bu": 1,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "謹于媐求九。初貞後寧。",
+          "measure": "謹於媐求九。治女政也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》內首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "邪其內主。于彼黃床。",
+          "measure": "邪其內主。遠乎寧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》內首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "爾儀而悲。坎我西階。",
+          "measure": "爾儀而悲。代母情也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》內首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "好小好危。喪其縕袍。厲。",
+          "measure": "好小好危。不足榮也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》內首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "龍下于泥。君子利用取媐。遇庸夷。",
+          "measure": "龍下于泥。陽下陰也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》內首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "黃昏於飛。內其羽。雖欲滿宮。不見其女。",
+          "measure": "黃昏內羽。不能自禁也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》內首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "枯垣生莠。皬頭內其稚婦。有。",
+          "measure": "枯垣生莠。物慶類也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》內首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "內不克婦。荒家及國。涉深不側。",
+          "measure": "內不克婦。國之孽也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》內首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "雨降於地。不得止。不得過。",
+          "measure": "雨降於地。澤節也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》內首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "name": "去",
+      "tetragram": "𝍇",
+      "statement": "去。陽去其陰。陰去其陽。物咸倜倡。",
+      "digits": {
+        "fang": 3,
+        "zhou": 2,
+        "bu": 1,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "去此靈淵。舍彼枯園。",
+          "measure": "去此靈淵。不以謙將也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》去首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "去彼枯園。捨下靈淵。",
+          "measure": "捨下靈淵。謙道光也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》去首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "高其歩。之堂有露。",
+          "measure": "高歩有露。妄行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》去首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "去于子父。去于臣主。",
+          "measure": "去于子父。非所望也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》去首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "攓其衣。之庭有麋。",
+          "measure": "攓其衣。亦可懼也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》去首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "躬去于成。天遺其名。",
+          "measure": "躬去于成。攘不居也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》去首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "去其德貞。三死不令。",
+          "measure": "去其德貞。終死醜也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》去首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "月高弦。火幾縣。不可以動。動有愆。",
+          "measure": "月弦火縣。恐見咎也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》去首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "求我不得。自我西北。",
+          "measure": "求我不得。安可久也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》去首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "name": "晦",
+      "tetragram": "𝍈",
+      "statement": "晦。陰登于陽。陽降于陰。物咸喪明。",
+      "digits": {
+        "fang": 3,
+        "zhou": 2,
+        "bu": 2,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "同冥獨見。幽真。",
+          "measure": "同冥獨見。中獨照也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》晦首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "盲征否。",
+          "measure": "盲征否。明不見道也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》晦首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "陰行陽從。利作不凶。",
+          "measure": "陰行陽從。事大外也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》晦首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "晦其類。失金匱。",
+          "measure": "晦其類。法度廢也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》晦首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "日正中。月正隆。君子自晦不入窮。",
+          "measure": "日中月隆。明恐挫也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》晦首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "玄鳥維愁。明降於幽。",
+          "measure": "玄鳥維愁。將下昧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》晦首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "睄提明。或遵之行。",
+          "measure": "睄提明。德將遵行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》晦首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "視非其真。夷其右目。滅國喪家。",
+          "measure": "視非夷目。國以喪也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》晦首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "晦冥冥。利於不明之貞。",
+          "measure": "晦冥之利。不得獨明也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》晦首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "name": "瞢",
+      "tetragram": "𝍉",
+      "statement": "瞢。陰征南。陽征北。物失明貞。莫不瞢瞢。",
+      "digits": {
+        "fang": 3,
+        "zhou": 2,
+        "bu": 2,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "瞢腹睒天。不覩其畛。",
+          "measure": "瞢腹睒天。無能見也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》瞢首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "明腹睒天。靚其根。",
+          "measure": "明腹睒天。中獨爛也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》瞢首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "師或導射。豚其埻。",
+          "measure": "師或導射。無以辨也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》瞢首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "鑒貞不迷。於人攸資。",
+          "measure": "鑒貞不迷。誠可信也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》瞢首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "倍明仮光。觸蒙昏。",
+          "measure": "倍明仮光。人所叛也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》瞢首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "瞢瞢之離。不宜熒且妮。",
+          "measure": "瞢瞢之離。中不眩也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》瞢首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "瞢好明其所惡。",
+          "measure": "瞢好之惡。著不昧也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》瞢首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "昏辰利於月。小貞未有及星。",
+          "measure": "昏辰利月。尚可願也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》瞢首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "時𨲠𨲠。不獲其嘉。男子折笄。婦人易哿。",
+          "measure": "不獲其嘉。男死婦歎也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》瞢首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "name": "窮",
+      "tetragram": "𝍊",
+      "statement": "窮。陰氣塞宇。陽亡其所。萬物窮遽。",
+      "digits": {
+        "fang": 3,
+        "zhou": 2,
+        "bu": 2,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "窮其窮。而民好中。",
+          "measure": "窮其窮。情在中也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》窮首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "窮不窮。而民不中。",
+          "measure": "窮不窮。詐可隆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》窮首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "窮思達。",
+          "measure": "窮思達。師在心也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》窮首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "土不和。木科橢。",
+          "measure": "土不和。病乎民也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》窮首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "羹無糝。其腹坎坎。不失其範。",
+          "measure": "食不糝。猶不失正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》窮首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "山無角。水無鱗。困犯身。",
+          "measure": "山無角。困百姓也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》窮首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "正其足。蹛於狴獄。三歲見録。",
+          "measure": "正其足。險得平也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》窮首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "涉于霜雪。累項於。",
+          "measure": "累項於。亦不足生也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》窮首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "破璧毀圭。曰竈生鼃。天禍以他。",
+          "measure": "破璧毀圭。逢不幸也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》窮首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "name": "割",
+      "tetragram": "𝍋",
+      "statement": "割。陰氣割物。陽形縣殺。七日幾絕。",
+      "digits": {
+        "fang": 3,
+        "zhou": 2,
+        "bu": 3,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "割其耳目。及其心腹。厲。",
+          "measure": "割其耳目。中無外也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》割首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "割其肬贅。利以無穢。",
+          "measure": "割其肬贅。惡不得大也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》割首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "割鼻食口。喪其息主。",
+          "measure": "割鼻喪主。損無榮也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》割首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "宰割平平。",
+          "measure": "宰割平平。能有誠也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》割首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "割其股肱。喪其服馬。",
+          "measure": "割其股肱。亡大臣也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》割首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "割之無創。飽于四方。",
+          "measure": "割之無創。道可分也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》割首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "紫蜺矞雲朋圍日。其疾不割。",
+          "measure": "紫蜺矞雲。不知刊也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》割首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "割其蠹。得我心疾。",
+          "measure": "割其蠹。國所便也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》割首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "割肉取骨。滅頂於血。",
+          "measure": "割肉滅血。不能自全也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》割首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "name": "止",
+      "tetragram": "𝍌",
+      "statement": "止。陰大止物于上。陽亦止物於下。下上俱止。",
+      "digits": {
+        "fang": 3,
+        "zhou": 2,
+        "bu": 3,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "止於止。內明無咎。",
+          "measure": "止于止。智足明也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》止首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "車軔俟。馬酋止。",
+          "measure": "車軔俟。不可以行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》止首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "關其門戶。用止狂蠱。",
+          "measure": "關其門戶。禦不當也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》止首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "止于童木。求其疏穀。",
+          "measure": "止于童木。其求窮也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》止首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "柱奠廬。蓋蓋車。轂均疏。",
+          "measure": "柱及蓋轂。貴中也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》止首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "方輪謙軸。坎坷其輿。",
+          "measure": "方輪坎坷。還自震也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》止首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "車累其傂。馬擸其蹄。止貞。",
+          "measure": "車累馬擸。行可鄰也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》止首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "弓善反。弓惡反。善馬很。惡馬很。絕弸破車終不偃。",
+          "measure": "弓反馬很。終不可以也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》止首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "折于株木。輆于砭石。止。",
+          "measure": "折木輆石。君子所止也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》止首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 72,
+      "name": "堅",
+      "tetragram": "𝍍",
+      "statement": "堅。陰形胼冒。陽喪其緒。物競堅彊。",
+      "digits": {
+        "fang": 3,
+        "zhou": 2,
+        "bu": 3,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "磐石固內。不化貞。",
+          "measure": "磐石固內。不可化也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》堅首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "堅白玉形。內化貞。",
+          "measure": "堅白玉形。可爲也",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》堅首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "堅不淩。或泄其中。",
+          "measure": "堅不淩。不能持齊也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》堅首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "小螽營營。螮其蛡。蛡不介。在堅螮。",
+          "measure": "小螽營營。固其氐也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》堅首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "蛡大螮小。虛。",
+          "measure": "蛡大螮小。國空虛也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》堅首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "韱螮紗紗。縣於九州。",
+          "measure": "韱螮之縣。民以康也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》堅首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "堅顛觸塚。",
+          "measure": "堅顛觸塚。不知所行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》堅首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "個堅禍。維用解豸之貞。",
+          "measure": "個堅禍。用直方也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》堅首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "螽焚其翊。喪於屍。",
+          "measure": "螽焚其翊。所憑喪也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》堅首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "name": "成",
+      "tetragram": "𝍎",
+      "statement": "成。陰氣方清。陽藏於靈。物濟成形。",
+      "digits": {
+        "fang": 3,
+        "zhou": 3,
+        "bu": 1,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "成若否。其用不已。冥。",
+          "measure": "成若否。所以不敗也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》成首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "成微改改。未成而始。",
+          "measure": "成微改改。不能自遂也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》成首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "成躍以縮。成飛不逐。",
+          "measure": "成躍以縮。成德壯也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》成首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "將成矜敗。",
+          "measure": "將成之敗。成道病也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》成首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "中成獨督。大。",
+          "measure": "中成獨督。能處中也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》成首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "成魁鎖。以成獲禍。",
+          "measure": "成之魁鎖。不以謙也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》成首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "成關補。",
+          "measure": "成關之補。固難承也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》成首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "時成不成。天降亡貞。",
+          "measure": "時成不成。獨矢中也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》成首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "誠窮入於敗。毀誠。君子不誠。",
+          "measure": "成窮以毀。君子以終也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》成首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "name": "䦯",
+      "tetragram": "𝍏",
+      "statement": "䦯。陰陽交跌。相闔成一。其禍泣萬物。",
+      "digits": {
+        "fang": 3,
+        "zhou": 3,
+        "bu": 1,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "圜方杌棿。其內窾換。",
+          "measure": "圜方杌棿。內相失也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䦯首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "䦯無間。",
+          "measure": "無間之䦯。一其二也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䦯首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "龍襲非其穴。光亡於室。",
+          "measure": "龍襲非其穴。失其常也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䦯首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "臭肥滅鼻。利美貞。",
+          "measure": "滅鼻之貞。沒所芳也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䦯首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "齧骨折齒。滿缶。",
+          "measure": "齧骨折齒。大貪利也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䦯首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "飲汗吭吭。得其膏滑。",
+          "measure": "飲汗吭吭。道足嗜也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䦯首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "䦯其差。前合後離。",
+          "measure": "䦯其差。其合離也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䦯首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "輔其折。廅其缺。其人暉且偈。",
+          "measure": "輔折廅缺。猶可善也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䦯首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "陰陽啓𠯒。其變赤白。",
+          "measure": "陰陽啟𠯒。極則反也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》䦯首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "name": "失",
+      "tetragram": "𝍐",
+      "statement": "失。陰大作賊。陽不能得。物陷不測。",
+      "digits": {
+        "fang": 3,
+        "zhou": 3,
+        "bu": 1,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "刺虛滅刃。",
+          "measure": "刺虛滅刃。深自幾也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》失首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "藐德靈微。失。",
+          "measure": "藐德之失。不知畏微也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》失首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "卒而從而。恤而竦而。于其心祖。",
+          "measure": "卒而從而。能自改也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》失首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "信過不食。至於側匿。",
+          "measure": "信過不食。矢祿正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》失首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "黃兒以中蕃。君子以之洗於愆。",
+          "measure": "黃兒以中。過以洗也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》失首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "滿其倉。蕪其田。食其寶。不養其根。",
+          "measure": "滿食蕪田。不能修本也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》失首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "疾則藥。巫則酌。",
+          "measure": "疾藥巫酌。禍可轉也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》失首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "雌鳴於辰。牝角魚木。",
+          "measure": "雌鳴於辰。厥正反也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》失首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "日月之逝。改於屍。",
+          "measure": "改于屍。尚不遠也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》失首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "name": "劇",
+      "tetragram": "𝍑",
+      "statement": "劇。陰窮大泣于陽。無介儔。離之劇。",
+      "digits": {
+        "fang": 3,
+        "zhou": 3,
+        "bu": 2,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "骨累其肉。內幽。",
+          "measure": "骨累其肉。賊內行也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》劇首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "血岀之蝕。凶貞。",
+          "measure": "血岀之蝕。君子內傷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》劇首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "酒作失德。鬼睒其室。",
+          "measure": "酒作失德。不能將也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》劇首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "食于劇。父母采餕。若。",
+          "measure": "食劇以若。爲順祿也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》劇首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "出野見虛。有虎牧豬。攓絝與襦。",
+          "measure": "出野見虛。無所措足也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》劇首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "四國滿斯。宅。",
+          "measure": "四國滿斯。求安宅也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》劇首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "麃而豐而。戴禍顔而。",
+          "measure": "麃而豐而。戴禍較也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》劇首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "缾累於繘。貞顇。",
+          "measure": "累於缾。厥職迫也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》劇首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "海水群飛。弊于天杭。",
+          "measure": "海水群飛。終不可語也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》劇首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "name": "馴",
+      "tetragram": "𝍒",
+      "statement": "馴。陰氣大順。渾沌無端。莫見其根。",
+      "digits": {
+        "fang": 3,
+        "zhou": 3,
+        "bu": 2,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "黃靈幽貞。馴。",
+          "measure": "黃靈幽貞。順以正也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》馴首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "𡢘其膏。女子之勞。不靜亡命。",
+          "measure": "𡢘膏之亡。不能清靜也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》馴首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "牝貞常慈。衛其根。",
+          "measure": "牝貞常慈。不忘本也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》馴首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "徇其勞。不如五之豪。",
+          "measure": "徇其勞。伐善也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》馴首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "靈囊大包。其德珍黃。",
+          "measure": "靈囊大包。不敢自盛也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》馴首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "囊失括。泄珍器。",
+          "measure": "囊失括。臣口諡也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》馴首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "方堅犯順。利臣貞。",
+          "measure": "方堅犯順。守正節也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》馴首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "馴非其正。不保厥命。",
+          "measure": "馴非其正。無所統一也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》馴首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "馴義忘生。賴於天貞。",
+          "measure": "馴義忘生。受命必也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》馴首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 78,
+      "name": "將",
+      "tetragram": "𝍓",
+      "statement": "將。陰氣濟物乎上。陽信將複始乎下。",
+      "digits": {
+        "fang": 3,
+        "zhou": 3,
+        "bu": 2,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "將造邪。元厲。",
+          "measure": "將造邪。危作主也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》將首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "將無疵。元睟。",
+          "measure": "將無疵。易爲後也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》將首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "爐鈞否。利用止。",
+          "measure": "爐鈞否。化內傷也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》將首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "將飛得羽。利以登於天。",
+          "measure": "將飛得羽。其輔強也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》將首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "大爵將飛。撥其翮。毛羽雖衆。不得適。",
+          "measure": "大雀拔翮。不足賴也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》將首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "日失烈烈。君子將衰降。",
+          "measure": "日失烈烈。自光大也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》將首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "趹舡跋車。其害不遐。",
+          "measure": "趹舡跋車。不遠害也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》將首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "小子在淵。丈人播舡。",
+          "measure": "丈人播舡。濟弱世也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》將首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "紅蠶緣于枯桑。其繭不黃。",
+          "measure": "緣枯不黃。蠶功敗也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》將首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "name": "難",
+      "tetragram": "𝍔",
+      "statement": "難。陰氣方難。水凝地阱。陽弱於淵。",
+      "digits": {
+        "fang": 3,
+        "zhou": 3,
+        "bu": 3,
+        "jia": 1
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "難我冥冥。",
+          "measure": "難我冥冥。見未形也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》難首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "凍于冰漬。狂馬揣木。",
+          "measure": "狂馬揣木。妄生也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》難首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "中堅剛。難於非常。",
+          "measure": "中堅剛。終莫傾也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》難首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "卵破石毈。",
+          "measure": "卵破之毈。小人難也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》難首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "難無間。難大不勤。",
+          "measure": "難無間。中密塞也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》難首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "大車川川。上輆於山。下觸於川。",
+          "measure": "大車川川。上下軔也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》難首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "拔石袗袗。力沒以引。",
+          "measure": "拔石袗袗。乘時也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》難首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "觸石決木。維折角。",
+          "measure": "觸石決木。非所治也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》難首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "角觟褫。終以直。其有犯。",
+          "measure": "角觟褫。終以直之也",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》難首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "name": "勤",
+      "tetragram": "𝍕",
+      "statement": "勤。陰凍冱，戁創於外。微陽邸冥，膂力於內。",
+      "digits": {
+        "fang": 3,
+        "zhou": 3,
+        "bu": 3,
+        "jia": 2
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "勤謀於心。否貞。",
+          "measure": "勤謀否貞。中不正也",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》勤首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "勞有恩。勤悾悾。君子有中。",
+          "measure": "勞有恩勤。有諸情也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》勤首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "羈角之吾。其泣呱呱。未得鏹扶。",
+          "measure": "羈角之吾。不得命也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》勤首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "勤於力。放倍忘食。大人有克。",
+          "measure": "勤力忘食。大人德也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》勤首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "狂蹇蹇。禍邇福遠。",
+          "measure": "狂之蹇蹇。遠乎福也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》勤首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "勤有成功。幾於天。",
+          "measure": "勤有成功。天所來輔也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》勤首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "勞牽。不其鼻於尾。弊。",
+          "measure": "勞牽之弊。其道逆也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》勤首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "勞踖踖。心爽蒙柴不卻。",
+          "measure": "勞踖踖。躬殉國也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》勤首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "其勤其勤。抱車入淵。負舟上山。",
+          "measure": "其勤其勤。勞不得也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》勤首第9赞"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "name": "養",
+      "tetragram": "𝍖",
+      "statement": "養：陰弸于野，陽蓲萬物。赤之於下。",
+      "digits": {
+        "fang": 3,
+        "zhou": 3,
+        "bu": 3,
+        "jia": 3
+      },
+      "praises": [
+        {
+          "number": 1,
+          "label": "初一",
+          "original": "藏心於淵。美厥靈根。",
+          "measure": "藏心於淵。神不外也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》養首第1赞"
+        },
+        {
+          "number": 2,
+          "label": "次二",
+          "original": "墨養邪。元函匪貞。",
+          "measure": "墨養邪。中心敗也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》養首第2赞"
+        },
+        {
+          "number": 3,
+          "label": "次三",
+          "original": "糞以肥丘。育厥根荄。",
+          "measure": "糞以肥丘。中光大也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》養首第3赞"
+        },
+        {
+          "number": 4,
+          "label": "次四",
+          "original": "燕食扁扁。其志𠑩𠑩。利用征賈。",
+          "measure": "燕食扁扁。志在賴也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》養首第4赞"
+        },
+        {
+          "number": 5,
+          "label": "次五",
+          "original": "黃心在腹。白骨生肉。孚德不復。",
+          "measure": "黃心在腹。上德天也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》養首第5赞"
+        },
+        {
+          "number": 6,
+          "label": "次六",
+          "original": "次次。一日三餼。祇牛之兆。肥不利。",
+          "measure": "次次之餼。肥無身也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》養首第6赞"
+        },
+        {
+          "number": 7,
+          "label": "次七",
+          "original": "小子牽象。婦人徽猛。君子養病。",
+          "measure": "牽象養病。不相因也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》養首第7赞"
+        },
+        {
+          "number": 8,
+          "label": "次八",
+          "original": "鯁不脫。毒疾發。鬼上壟。",
+          "measure": "鯁疾之發。歸於墳也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》養首第8赞"
+        },
+        {
+          "number": 9,
+          "label": "次九",
+          "original": "星如歲如。複繼之初。",
+          "measure": "星如歲如。終養始也。",
+          "measureMarkerPresent": true,
+          "source": "《太玄经》養首第9赞"
+        }
+      ]
+    }
+  ]
+}

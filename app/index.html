@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="本地离线运行的古籍占筮与术数工具，按不同古籍分别进入对应玩法。"
+    />
+    <title>古籍占筮</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%239f2f25'/%3E%3Cpath d='M18 22h28v6H18zm0 14h11v6H18zm17 0h11v6H35z' fill='%23f4efe5'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">古籍占筮与术数</p>
+        <h1>古籍占筮</h1>
+      </header>
+
+      <main>
+        <section class="panel inquiry-panel" aria-labelledby="inquiry-heading">
+          <div class="section-heading compact-heading">
+            <div>
+              <p class="section-kicker">占问</p>
+              <h2 id="inquiry-heading">所问之事</h2>
+            </div>
+          </div>
+          <label class="field field-wide" for="question">
+            <span class="sr-only">所问之事</span>
+            <textarea
+              id="question"
+              rows="3"
+              maxlength="200"
+              placeholder="写下所问之事；排盘或查古籍可以留空"
+            ></textarea>
+          </label>
+        </section>
+
+        <section class="method-catalog" aria-labelledby="method-catalog-heading">
+          <div class="catalog-heading">
+            <p class="section-kicker">选择玩法</p>
+            <h2 id="method-catalog-heading">古籍各法</h2>
+          </div>
+          <div id="method-groups" class="method-groups"></div>
+        </section>
+
+        <section id="method-workspace" class="method-workspace" hidden>
+          <section class="panel classical-start-panel" aria-labelledby="method-workspace-title">
+          <div class="method-workspace-heading">
+            <div>
+              <p id="method-workspace-group" class="section-kicker"></p>
+              <h2 id="method-workspace-title" tabindex="-1"></h2>
+            </div>
+            <button id="method-workspace-close" class="text-button" type="button">收起</button>
+          </div>
+          <p id="method-workspace-summary" class="method-summary"></p>
+          <form id="method-workspace-form" novalidate>
+            <div id="method-workspace-fields" class="method-fields"></div>
+            <div class="method-run-row">
+              <label class="field method-speed-field" for="method-workspace-speed">
+                <span>演算速度</span>
+                <select id="method-workspace-speed">
+                  <option value="220">较快</option>
+                  <option value="460" selected>适中</option>
+                  <option value="760">从容</option>
+                </select>
+              </label>
+              <div class="form-actions">
+                <button id="method-workspace-start" class="primary-button" type="submit">开始</button>
+                <p id="method-workspace-status" class="status" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+          </form>
+          <p id="method-workspace-source" class="method-source"></p>
+          </section>
+
+          <section id="method-animation" class="panel classical-animation" aria-labelledby="method-animation-heading" tabindex="-1" hidden>
+            <div class="section-heading">
+              <div>
+                <p class="section-kicker">过程</p>
+                <h2 id="method-animation-heading">依古法演算</h2>
+              </div>
+              <span id="method-animation-progress" class="step-badge" role="status" aria-live="polite">准备开始</span>
+            </div>
+            <div class="classical-stage-visual">
+              <span id="method-animation-glyph" class="classical-stage-glyph" aria-hidden="true">演</span>
+              <p id="method-animation-detail" role="status" aria-live="polite" aria-atomic="true"></p>
+            </div>
+            <ol id="method-animation-steps" class="classical-steps"></ol>
+          </section>
+
+          <section id="method-results" class="classical-results" aria-labelledby="method-results-heading" tabindex="-1" hidden>
+            <section class="panel classical-result-panel">
+              <div class="section-heading compact-heading">
+                <div>
+                  <p class="section-kicker">结果</p>
+                  <h2 id="method-results-heading"></h2>
+                </div>
+              </div>
+              <p id="method-result-subtitle" class="classical-result-subtitle"></p>
+              <dl id="method-result-items" class="classical-result-items"></dl>
+            </section>
+
+            <section class="panel classical-passages" aria-labelledby="method-passages-heading">
+              <div class="section-heading compact-heading">
+                <div>
+                  <p class="section-kicker">古籍原文</p>
+                  <h2 id="method-passages-heading">本次所用原文</h2>
+                </div>
+              </div>
+              <div id="method-passages" class="classical-passage-grid"></div>
+            </section>
+
+            <section class="panel reading-summary" aria-labelledby="method-analysis-heading">
+              <div class="section-heading compact-heading">
+                <div><h2 id="method-analysis-heading">解析</h2></div>
+              </div>
+              <dl class="summary-question">
+                <dt>所问之事</dt>
+                <dd id="method-question">未填写</dd>
+              </dl>
+              <div id="method-analysis" class="summary-content"></div>
+            </section>
+          </section>
+        </section>
+
+        <section id="meihua-workspace" class="meihua-workspace" aria-label="梅花易数年月日時起卦" hidden>
+          <section class="panel meihua-start-panel" aria-labelledby="meihua-heading">
+            <div class="section-heading">
+              <div>
+                <p class="section-kicker">梅花易数</p>
+                <h2 id="meihua-heading" tabindex="-1">年月日時起卦</h2>
+              </div>
+              <button id="meihua-workspace-close" class="text-button" type="button">收起</button>
+            </div>
+
+            <form id="meihua-form" novalidate>
+              <div class="meihua-fields">
+                <label class="field" for="meihua-category">
+                  <span>所问类别</span>
+                  <select id="meihua-category" required>
+                    <option value="general">综合</option>
+                    <option value="marriage">婚姻</option>
+                    <option value="plan">求谋</option>
+                    <option value="career">求名</option>
+                    <option value="wealth">求财</option>
+                    <option value="trade">交易</option>
+                    <option value="travel">出行</option>
+                    <option value="traveler">行人</option>
+                    <option value="lost">失物</option>
+                    <option value="health">疾病</option>
+                    <option value="lawsuit">官讼</option>
+                    <option value="home">家宅</option>
+                  </select>
+                </label>
+                <label class="field" for="meihua-datetime">
+                  <span>公历起卦时间</span>
+                  <input id="meihua-datetime" type="datetime-local" required />
+                </label>
+                <label class="field" for="meihua-speed">
+                  <span>演算速度</span>
+                  <select id="meihua-speed">
+                    <option value="260">较快</option>
+                    <option value="520" selected>适中</option>
+                    <option value="850">从容</option>
+                  </select>
+                </label>
+              </div>
+              <div class="form-actions">
+                <button id="meihua-start" class="primary-button" type="submit">开始起卦</button>
+                <p id="meihua-status" class="status" role="status" aria-live="polite">填写公历起卦时间后即可起卦。</p>
+              </div>
+            </form>
+          </section>
+
+          <section id="meihua-animation" class="panel meihua-animation" aria-labelledby="meihua-animation-heading" tabindex="-1" hidden>
+            <div class="section-heading">
+              <div>
+                <p class="section-kicker">演算</p>
+                <h2 id="meihua-animation-heading">年月日时成卦</h2>
+              </div>
+              <span id="meihua-progress" class="step-badge" role="status" aria-live="polite" aria-atomic="true">准备演算</span>
+            </div>
+            <div id="meihua-number-stage" class="meihua-number-stage" aria-hidden="true"></div>
+            <ol id="meihua-steps" class="meihua-steps" aria-label="年月日时演算步骤"></ol>
+          </section>
+
+          <section id="meihua-results" class="meihua-results" aria-labelledby="meihua-results-heading" tabindex="-1" hidden>
+            <div class="results-heading">
+              <div>
+                <p class="section-kicker">卦成</p>
+                <h2 id="meihua-results-heading">本次卦象</h2>
+              </div>
+            </div>
+
+            <div class="meihua-hexagram-summary">
+              <article class="panel hexagram-card">
+                <p class="card-label">本卦</p>
+                <h3 id="meihua-primary-name"></h3>
+                <p id="meihua-primary-detail" class="hexagram-number"></p>
+                <div id="meihua-primary-diagram" class="hexagram-diagram"></div>
+              </article>
+              <article class="panel hexagram-card">
+                <p class="card-label">互卦</p>
+                <h3 id="meihua-mutual-name"></h3>
+                <p id="meihua-mutual-detail" class="hexagram-number"></p>
+                <div id="meihua-mutual-diagram" class="hexagram-diagram"></div>
+              </article>
+              <article class="panel hexagram-card">
+                <p class="card-label">变卦</p>
+                <h3 id="meihua-changed-name"></h3>
+                <p id="meihua-changed-detail" class="hexagram-number"></p>
+                <div id="meihua-changed-diagram" class="hexagram-diagram"></div>
+              </article>
+            </div>
+
+            <section class="panel meihua-body-use" aria-labelledby="meihua-body-use-heading">
+              <div class="section-heading compact-heading">
+                <div>
+                  <p class="section-kicker">体用生克</p>
+                  <h2 id="meihua-body-use-heading">体、用、互、变</h2>
+                </div>
+                <span id="meihua-moving-badge" class="step-badge"></span>
+              </div>
+              <div id="meihua-relations" class="meihua-relations"></div>
+              <div class="meihua-source-pair">
+                <article class="classic-card">
+                  <h3 id="meihua-bodyuse-title"></h3>
+                  <blockquote id="meihua-bodyuse-original" class="classic-text"></blockquote>
+                  <p id="meihua-bodyuse-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-bodyuse-source" class="source-summary"></p>
+                </article>
+                <article class="classic-card">
+                  <h3 id="meihua-five-elements-title"></h3>
+                  <blockquote id="meihua-five-elements-original" class="classic-text"></blockquote>
+                  <p id="meihua-five-elements-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-five-elements-source" class="source-summary"></p>
+                </article>
+                <article class="classic-card">
+                  <h3 id="meihua-party-rule-title"></h3>
+                  <blockquote id="meihua-party-rule-original" class="classic-text"></blockquote>
+                  <p id="meihua-party-rule-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-party-rule-source" class="source-summary"></p>
+                </article>
+                <article class="classic-card">
+                  <h3 id="meihua-mutual-roles-title"></h3>
+                  <blockquote id="meihua-mutual-roles-original" class="classic-text"></blockquote>
+                  <p id="meihua-mutual-roles-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-mutual-roles-source" class="source-summary"></p>
+                </article>
+                <article class="classic-card">
+                  <h3 id="meihua-sequence-title"></h3>
+                  <blockquote id="meihua-sequence-original" class="classic-text"></blockquote>
+                  <p id="meihua-sequence-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-sequence-source" class="source-summary"></p>
+                </article>
+                <article class="classic-card">
+                  <h3 id="meihua-season-title"></h3>
+                  <blockquote id="meihua-season-original" class="classic-text"></blockquote>
+                  <p id="meihua-season-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-season-source" class="source-summary"></p>
+                </article>
+                <article class="classic-card">
+                  <h3 id="meihua-season-rule-title"></h3>
+                  <blockquote id="meihua-season-rule-original" class="classic-text"></blockquote>
+                  <p id="meihua-season-rule-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-season-rule-source" class="source-summary"></p>
+                </article>
+              </div>
+            </section>
+
+            <section class="panel meihua-classics" aria-labelledby="meihua-cast-source-heading">
+              <div class="section-heading compact-heading">
+                <div>
+                  <p class="section-kicker">古籍原文</p>
+                  <h2 id="meihua-cast-source-heading">起卦依据</h2>
+                </div>
+              </div>
+              <div class="meihua-source-pair">
+                <article class="classic-card">
+                  <h3 id="meihua-innate-title"></h3>
+                  <blockquote id="meihua-innate-original" class="classic-text"></blockquote>
+                  <p id="meihua-innate-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-innate-source" class="source-summary"></p>
+                </article>
+                <article class="classic-card">
+                  <h3 id="meihua-cast-title"></h3>
+                  <blockquote id="meihua-cast-original" class="classic-text"></blockquote>
+                  <p id="meihua-cast-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-cast-source" class="source-summary"></p>
+                </article>
+                <article class="classic-card">
+                  <h3 id="meihua-mutual-rule-title"></h3>
+                  <blockquote id="meihua-mutual-rule-original" class="classic-text"></blockquote>
+                  <p id="meihua-mutual-rule-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-mutual-rule-source" class="source-summary"></p>
+                </article>
+                <article class="classic-card">
+                  <h3 id="meihua-observation-title"></h3>
+                  <blockquote id="meihua-observation-original" class="classic-text"></blockquote>
+                  <p id="meihua-observation-explanation" class="classic-plain-explanation"></p>
+                  <p id="meihua-observation-source" class="source-summary"></p>
+                </article>
+              </div>
+            </section>
+
+            <section class="panel meihua-category-reading" aria-labelledby="meihua-category-heading">
+              <div class="section-heading compact-heading">
+                <div>
+                  <p class="section-kicker">所问类别</p>
+                  <h2 id="meihua-category-heading"></h2>
+                </div>
+              </div>
+              <blockquote id="meihua-category-original" class="classic-text"></blockquote>
+              <p id="meihua-category-explanation" class="classic-plain-explanation"></p>
+              <p id="meihua-category-source" class="source-summary"></p>
+            </section>
+
+            <section class="panel reading-summary" aria-labelledby="meihua-analysis-heading">
+              <div class="section-heading compact-heading">
+                <div><h2 id="meihua-analysis-heading">解析</h2></div>
+              </div>
+              <dl class="summary-question">
+                <dt>所问之事</dt>
+                <dd id="meihua-question">未填写</dd>
+              </dl>
+              <div id="meihua-analysis" class="summary-content"></div>
+            </section>
+          </section>
+        </section>
+
+        <section id="dayan-workspace" class="dayan-workspace" aria-label="周易大衍筮法" hidden>
+        <section class="panel cast-panel" aria-labelledby="cast-heading">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">周易</p>
+              <h2 id="cast-heading" tabindex="-1">大衍筮法</h2>
+            </div>
+            <button id="dayan-workspace-close" class="text-button" type="button">收起</button>
+          </div>
+
+          <form id="cast-form" novalidate>
+            <div class="form-row">
+              <label class="field field-compact" for="speed">
+                <span>演算速度</span>
+                <select id="speed">
+                  <option value="110">较快</option>
+                  <option value="190" selected>适中</option>
+                  <option value="340">从容</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button id="cast-button" class="primary-button" type="submit">开始亲手起卦</button>
+              <p id="status" class="status" role="status" aria-live="polite">古籍数据载入后即可起卦。</p>
+            </div>
+          </form>
+        </section>
+
+        <section id="animation" class="panel animation-panel" aria-labelledby="animation-heading" hidden>
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">演算</p>
+              <h2 id="animation-heading">六爻十八变</h2>
+            </div>
+            <span id="animation-progress" class="step-badge">准备演算</span>
+          </div>
+
+          <section id="manual-split" class="manual-split" aria-labelledby="manual-split-heading" hidden>
+            <div class="manual-split-heading">
+              <div>
+                <p class="card-label">亲手分蓍</p>
+                <h3 id="manual-split-heading">请在草束上信手一分</h3>
+              </div>
+              <span id="manual-split-count" class="step-badge">第 1 次 / 18</span>
+            </div>
+            <p id="manual-split-prompt" class="manual-split-prompt">当轮蓍草已经叠成一束，按住草束随手划一下；分开前不会显示哪边多、哪边少。</p>
+            <div
+              id="split-bundle"
+              class="split-bundle"
+              role="button"
+              tabindex="0"
+              aria-label="在叠放的蓍草束上划动，完成本次分蓍"
+            ></div>
+            <p class="keyboard-hint">鼠标或手指均可操作；使用键盘时按空格键或回车键。</p>
+          </section>
+
+          <div class="stalk-stage" aria-hidden="true">
+            <div class="pile-zone">
+              <span class="pile-label">左</span>
+              <div id="left-pile" class="stalk-pile"></div>
+            </div>
+            <div class="center-zone">
+              <div id="taken-stalk" class="taken-stalk"></div>
+              <span>挂一</span>
+            </div>
+            <div class="pile-zone">
+              <span class="pile-label">右</span>
+              <div id="right-pile" class="stalk-pile"></div>
+            </div>
+          </div>
+
+          <div class="calculation-strip">
+            <p id="step-title" class="step-title">等待开始</p>
+            <p id="step-detail" class="step-detail">每一步均取自本次起卦的真实演算日志。</p>
+            <div id="removed-count" class="removed-count">已取出 0 策</div>
+          </div>
+
+          <div>
+            <h3 class="minor-heading">已成之爻</h3>
+            <div id="formed-lines" class="formed-lines" aria-label="已完成的爻，自下而上排列"></div>
+          </div>
+        </section>
+
+        <section id="results" class="results" aria-labelledby="results-heading" tabindex="-1" hidden>
+          <div class="results-heading">
+            <div>
+              <p class="section-kicker">卦成</p>
+              <h2 id="results-heading">本次卦象</h2>
+            </div>
+          </div>
+
+          <div class="hexagram-summary">
+            <article class="panel hexagram-card">
+              <p class="card-label">本卦</p>
+              <h3 id="primary-name">待演算</h3>
+              <p id="primary-number" class="hexagram-number"></p>
+              <div id="primary-diagram" class="hexagram-diagram" aria-label="本卦卦象"></div>
+            </article>
+
+            <article class="panel moving-card">
+              <p class="card-label">动爻</p>
+              <h3 id="moving-summary">待演算</h3>
+              <div id="moving-lines" class="moving-list"></div>
+            </article>
+
+            <article class="panel hexagram-card">
+              <p class="card-label">之卦</p>
+              <h3 id="relating-name">待演算</h3>
+              <p id="relating-number" class="hexagram-number"></p>
+              <div id="relating-diagram" class="hexagram-diagram" aria-label="之卦卦象"></div>
+            </article>
+          </div>
+
+          <section class="panel reading-rule" aria-labelledby="reading-rule-heading">
+            <div class="section-heading compact-heading">
+              <div>
+                <p class="section-kicker">古法取辞</p>
+                <h2 id="reading-rule-heading">取辞依据</h2>
+              </div>
+              <span id="reading-rule-badge" class="step-badge">待演算</span>
+            </div>
+            <p id="reading-guidance" class="reading-guidance"></p>
+            <div id="selected-readings" class="selected-readings"></div>
+            <div class="rule-original">
+              <p class="card-label">《考变占》原文</p>
+              <blockquote id="reading-rule-original" class="classic-text"></blockquote>
+              <p id="reading-rule-note" class="rule-note"></p>
+              <div id="reading-rule-source" class="source-box"></div>
+            </div>
+          </section>
+
+          <div class="text-grid">
+            <article class="panel text-panel">
+              <p class="card-label">本卦卦辞</p>
+              <h3 id="primary-text-name"></h3>
+              <blockquote id="primary-judgment" class="classic-text"></blockquote>
+              <div id="primary-source" class="source-box"></div>
+            </article>
+
+            <article class="panel text-panel">
+              <p class="card-label">动爻爻辞</p>
+              <h3>逐爻原文</h3>
+              <div id="moving-texts" class="moving-texts"></div>
+            </article>
+
+            <article class="panel text-panel">
+              <p class="card-label">之卦卦辞</p>
+              <h3 id="relating-text-name"></h3>
+              <blockquote id="relating-judgment" class="classic-text"></blockquote>
+              <div id="relating-source" class="source-box"></div>
+            </article>
+          </div>
+
+          <section class="panel reading-summary" aria-labelledby="summary-heading">
+            <div class="section-heading compact-heading">
+              <div>
+                <h2 id="summary-heading">解析</h2>
+              </div>
+            </div>
+            <dl class="summary-question">
+              <dt>所问之事</dt>
+              <dd id="summary-question">未填写</dd>
+            </dl>
+            <div id="summary-content" class="summary-content"></div>
+          </section>
+        </section>
+        </section>
+      </main>
+
+    </div>
+
+    <script type="module" src="./hub.js"></script>
+    <script type="module" src="./meihua-ui.js"></script>
+    <script type="module" src="./ui.js"></script>
+  </body>
+</html>

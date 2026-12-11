@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "rule_set_id": "zhuzi-yixue-qimeng-kaobianzhan",
+  "title": "朱子《易学启蒙·考变占》零至六动爻取辞规则",
+  "source": {
+    "work_id": "yixue-qimeng-tongshi",
+    "work_title": "易學啟蒙通釋（四庫全書本）",
+    "edition_id": "wikisource-revision-529701",
+    "section": "考變占第四",
+    "source_url": "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%AD%B8%E5%95%9F%E8%92%99%E9%80%9A%E9%87%8B%20(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)%2F%E5%8D%B7%E4%B8%8B&oldid=529701",
+    "revision_id": 529701,
+    "revision_timestamp": "2016-10-03T11:47:26Z",
+    "source_file": "corpus/raw/wikisource/yixue-qimeng-tongshi-juanxia.json",
+    "sha256": "524f6746d16d05a57724bdfe71979fcb2e45d9e456aaec6eab49b77e31ce9961",
+    "rights": "work_rights=public_domain; transcription_license=CC BY-SA 4.0",
+    "license_url": "https://foundation.wikimedia.org/wiki/Legal:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License/en",
+    "review_status": "machine_extracted_requires_siku_scan_collation",
+    "transcription_dependency": {
+      "title": "Module:SKchar",
+      "source_url": "https://zh.wikisource.org/w/index.php?title=Module%3ASKchar&oldid=2458542",
+      "revision_id": 2458542,
+      "source_file": "corpus/raw/wikisource/skchar-module-2458542.json",
+      "sha256": "78e59d2704ac3f3ed5c6c06576b96e98b8ed0fd7342ec618d7238f0a7380ea36"
+    }
+  },
+  "use_in_app": true,
+  "corpus_compatibility": {
+    "zhouyi_data_file": "app/data/zhouyi.json",
+    "regular_line_model": "64_hexagrams_x_6_lines",
+    "use_nine": {
+      "required_when": {
+        "moving_count": 6,
+        "primary_hexagram_number": 1
+      },
+      "status": "available"
+    },
+    "use_six": {
+      "required_when": {
+        "moving_count": 6,
+        "primary_hexagram_number": 2
+      },
+      "status": "available"
+    }
+  },
+  "validation": {
+    "expected_rules": 7,
+    "actual_rules": 7,
+    "moving_counts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "inferred_by_analogy_counts": [
+      2,
+      4
+    ],
+    "pending_corpus_passages": [],
+    "available_corpus_passages": [
+      "use_nine",
+      "use_six"
+    ]
+  },
+  "rules": [
+    {
+      "moving_count": 0,
+      "original_text": "凡卦六爻皆不變則占本卦彖辭而以内卦為貞外卦為悔彖辭為卦下之辭孔子筮立衛公子元遇屯曰利建侯秦伯伐晉筮之遇蠱曰貞風也其悔山也",
+      "original_wikitext": "凡卦六爻皆不變則占本卦彖辭而以内卦為貞外卦為悔彖辭為卦下之辭孔子筮立衛公子元遇屯曰利建侯秦伯伐晉筮之遇蠱曰貞風也其悔山也",
+      "basis_type": "recorded_rule",
+      "inferred_by_analogy": false,
+      "source_url": "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%AD%B8%E5%95%9F%E8%92%99%E9%80%9A%E9%87%8B%20(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)%2F%E5%8D%B7%E4%B8%8B&oldid=529701",
+      "work_id": "yixue-qimeng-tongshi",
+      "edition_id": "wikisource-revision-529701",
+      "passage_id": "yixue-qimeng-tongshi.wikisource-revision-529701.kaobianzhan.moving-0",
+      "location": "卷下；考變占第四；wikitext第113行",
+      "rights": "work_rights=public_domain; transcription_license=CC BY-SA 4.0",
+      "sha256": "524f6746d16d05a57724bdfe71979fcb2e45d9e456aaec6eab49b77e31ce9961",
+      "review_status": "machine_extracted_requires_siku_scan_collation",
+      "source_file": "corpus/raw/wikisource/yixue-qimeng-tongshi-juanxia.json",
+      "source_line": 113
+    },
+    {
+      "moving_count": 1,
+      "original_text": "一爻變則以本卦變爻辭占沙隨程氏曰畢萬遇屯之比初九變也蔡墨曰乾之同人九二變也晉文公遇大有之暌九三變也陳敬仲遇觀之否九四變也南蒯遇坤之比六五變也晉獻公遇歸妹之暌上六變也",
+      "original_wikitext": "一爻變則以本卦變爻辭占沙隨程氏曰畢萬遇屯之比初九變也蔡墨曰乾之同人九二變也晉文公遇大有之暌九三變也陳敬仲遇觀之否九四變也南蒯遇坤之比六五變也晉獻公遇歸妹之暌上六變也",
+      "basis_type": "recorded_rule",
+      "inferred_by_analogy": false,
+      "source_url": "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%AD%B8%E5%95%9F%E8%92%99%E9%80%9A%E9%87%8B%20(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)%2F%E5%8D%B7%E4%B8%8B&oldid=529701",
+      "work_id": "yixue-qimeng-tongshi",
+      "edition_id": "wikisource-revision-529701",
+      "passage_id": "yixue-qimeng-tongshi.wikisource-revision-529701.kaobianzhan.moving-1",
+      "location": "卷下；考變占第四；wikitext第114行",
+      "rights": "work_rights=public_domain; transcription_license=CC BY-SA 4.0",
+      "sha256": "524f6746d16d05a57724bdfe71979fcb2e45d9e456aaec6eab49b77e31ce9961",
+      "review_status": "machine_extracted_requires_siku_scan_collation",
+      "source_file": "corpus/raw/wikisource/yixue-qimeng-tongshi-juanxia.json",
+      "source_line": 114
+    },
+    {
+      "moving_count": 2,
+      "original_text": "二爻變則以本卦二變爻辭占仍以上爻為主經𫝊無文今以例推之當如此",
+      "original_wikitext": "二爻變則以本卦二變爻辭占仍以上爻為主經{{SKchar|2652}}無文今以例推之當如此",
+      "basis_type": "zhuzi_inferred_by_analogy",
+      "inferred_by_analogy": true,
+      "source_url": "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%AD%B8%E5%95%9F%E8%92%99%E9%80%9A%E9%87%8B%20(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)%2F%E5%8D%B7%E4%B8%8B&oldid=529701",
+      "work_id": "yixue-qimeng-tongshi",
+      "edition_id": "wikisource-revision-529701",
+      "passage_id": "yixue-qimeng-tongshi.wikisource-revision-529701.kaobianzhan.moving-2",
+      "location": "卷下；考變占第四；wikitext第116行",
+      "rights": "work_rights=public_domain; transcription_license=CC BY-SA 4.0",
+      "sha256": "524f6746d16d05a57724bdfe71979fcb2e45d9e456aaec6eab49b77e31ce9961",
+      "review_status": "machine_extracted_requires_siku_scan_collation",
+      "source_file": "corpus/raw/wikisource/yixue-qimeng-tongshi-juanxia.json",
+      "source_line": 116
+    },
+    {
+      "moving_count": 3,
+      "original_text": "三爻變則占本卦及之卦之彖辭即以本卦為貞之卦為悔前十卦主貞後十卦主悔凡三爻變者通二十卦有圖在後　沙隨程氏曰晉公子重耳筮得國遇貞屯悔豫皆八蓋初與四五凡三爻變也初與五用九變四用六變其不變者二三上在兩卦皆為八故云皆八而司空季子占之曰皆利建侯",
+      "original_wikitext": "三爻變則占本卦及之卦之彖辭即以本卦為貞之卦為悔前十卦主貞後十卦主悔凡三爻變者通二十卦有圖在後　沙隨程氏曰晉公子重耳筮得國遇貞屯悔豫皆八蓋初與四五凡三爻變也初與五用九變四用六變其不變者二三上在兩卦皆為八故云皆八而司空季子占之曰皆利建侯",
+      "basis_type": "recorded_rule",
+      "inferred_by_analogy": false,
+      "source_url": "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%AD%B8%E5%95%9F%E8%92%99%E9%80%9A%E9%87%8B%20(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)%2F%E5%8D%B7%E4%B8%8B&oldid=529701",
+      "work_id": "yixue-qimeng-tongshi",
+      "edition_id": "wikisource-revision-529701",
+      "passage_id": "yixue-qimeng-tongshi.wikisource-revision-529701.kaobianzhan.moving-3",
+      "location": "卷下；考變占第四；wikitext第118行",
+      "rights": "work_rights=public_domain; transcription_license=CC BY-SA 4.0",
+      "sha256": "524f6746d16d05a57724bdfe71979fcb2e45d9e456aaec6eab49b77e31ce9961",
+      "review_status": "machine_extracted_requires_siku_scan_collation",
+      "source_file": "corpus/raw/wikisource/yixue-qimeng-tongshi-juanxia.json",
+      "source_line": 118
+    },
+    {
+      "moving_count": 4,
+      "original_text": "四爻變則以之卦二不變爻占仍以下爻為主經𫝊亦無文今以例推之當如此",
+      "original_wikitext": "四爻變則以之卦二不變爻占仍以下爻為主經{{SKchar|2652}}亦無文今以例推之當如此",
+      "basis_type": "zhuzi_inferred_by_analogy",
+      "inferred_by_analogy": true,
+      "source_url": "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%AD%B8%E5%95%9F%E8%92%99%E9%80%9A%E9%87%8B%20(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)%2F%E5%8D%B7%E4%B8%8B&oldid=529701",
+      "work_id": "yixue-qimeng-tongshi",
+      "edition_id": "wikisource-revision-529701",
+      "passage_id": "yixue-qimeng-tongshi.wikisource-revision-529701.kaobianzhan.moving-4",
+      "location": "卷下；考變占第四；wikitext第120行",
+      "rights": "work_rights=public_domain; transcription_license=CC BY-SA 4.0",
+      "sha256": "524f6746d16d05a57724bdfe71979fcb2e45d9e456aaec6eab49b77e31ce9961",
+      "review_status": "machine_extracted_requires_siku_scan_collation",
+      "source_file": "corpus/raw/wikisource/yixue-qimeng-tongshi-juanxia.json",
+      "source_line": 120
+    },
+    {
+      "moving_count": 5,
+      "original_text": "五爻變則以之卦不變爻占穆姜往東宫筮遇艮之八史曰是謂艮之隨葢五爻皆變唯二得八故不變也法宜以係小子失丈夫為占而史妄引隨之彖辭以對則非也",
+      "original_wikitext": "五爻變則以之卦不變爻占穆姜往東宫筮遇艮之八史曰是謂艮之隨葢五爻皆變唯二得八故不變也法宜以係小子失丈夫為占而史妄引隨之彖辭以對則非也",
+      "basis_type": "recorded_rule",
+      "inferred_by_analogy": false,
+      "source_url": "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%AD%B8%E5%95%9F%E8%92%99%E9%80%9A%E9%87%8B%20(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)%2F%E5%8D%B7%E4%B8%8B&oldid=529701",
+      "work_id": "yixue-qimeng-tongshi",
+      "edition_id": "wikisource-revision-529701",
+      "passage_id": "yixue-qimeng-tongshi.wikisource-revision-529701.kaobianzhan.moving-5",
+      "location": "卷下；考變占第四；wikitext第122行",
+      "rights": "work_rights=public_domain; transcription_license=CC BY-SA 4.0",
+      "sha256": "524f6746d16d05a57724bdfe71979fcb2e45d9e456aaec6eab49b77e31ce9961",
+      "review_status": "machine_extracted_requires_siku_scan_collation",
+      "source_file": "corpus/raw/wikisource/yixue-qimeng-tongshi-juanxia.json",
+      "source_line": 122
+    },
+    {
+      "moving_count": 6,
+      "original_text": "六爻變則乾坤占二用餘卦占之卦彖辭蔡墨曰乾之坤曰見羣龍无首吉是也然羣龍无首即坤之牝馬先迷也坤之利永貞即乾之不言所利也",
+      "original_wikitext": "六爻變則乾坤占二用餘卦占之卦彖辭蔡墨曰乾之坤曰見羣龍无首吉是也然羣龍无首即坤之牝馬先迷也坤之利永貞即乾之不言所利也",
+      "basis_type": "recorded_rule",
+      "inferred_by_analogy": false,
+      "source_url": "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%AD%B8%E5%95%9F%E8%92%99%E9%80%9A%E9%87%8B%20(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)%2F%E5%8D%B7%E4%B8%8B&oldid=529701",
+      "work_id": "yixue-qimeng-tongshi",
+      "edition_id": "wikisource-revision-529701",
+      "passage_id": "yixue-qimeng-tongshi.wikisource-revision-529701.kaobianzhan.moving-6",
+      "location": "卷下；考變占第四；wikitext第124行",
+      "rights": "work_rights=public_domain; transcription_license=CC BY-SA 4.0",
+      "sha256": "524f6746d16d05a57724bdfe71979fcb2e45d9e456aaec6eab49b77e31ce9961",
+      "review_status": "machine_extracted_requires_siku_scan_collation",
+      "source_file": "corpus/raw/wikisource/yixue-qimeng-tongshi-juanxia.json",
+      "source_line": 124
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "passages": {
+    "yixue-qimeng-tongshi.kaobian-zhan.moving-count-0": "六爻全不变时取本卦卦辞，并以内卦为贞、外卦为悔，原文又举屯、蛊两例说明这种取法。",
+    "yixue-qimeng-tongshi.kaobian-zhan.moving-count-1": "一爻变时只取本卦那条变爻的爻辞，所列六例分别说明从初爻到上爻的取法。",
+    "yixue-qimeng-tongshi.kaobian-zhan.moving-count-2": "两爻变时取本卦两条变爻的爻辞，并以上位的一爻为重，这是朱子依占例推定的规则。",
+    "yixue-qimeng-tongshi.kaobian-zhan.moving-count-3": "三爻变时同时取本卦和之卦卦辞，以本卦为贞、之卦为悔，再按所附二十卦图分辨侧重。",
+    "yixue-qimeng-tongshi.kaobian-zhan.moving-count-4": "四爻变时取之卦两条不变爻的爻辞，并以下位的一爻为重，这也是朱子依占例推定的规则。",
+    "yixue-qimeng-tongshi.kaobian-zhan.moving-count-5": "五爻变时取之卦唯一不变爻的爻辞，穆姜之筮说明不应另引之卦卦辞代替。",
+    "yixue-qimeng-tongshi.kaobian-zhan.moving-count-6": "六爻全变时，乾坤取用九或用六，其余各卦取之卦卦辞。"
+  }
+}
